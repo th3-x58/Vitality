@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#F8FAFD" />
+<stop offset="100%" stop-color="#ECF2FA" />
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="320" height="320" rx="28" fill="url(#bgGrad)" />
+<ellipse cx="160" cy="272" rx="112" ry="12" fill="#DCE6F2" opacity="0.75" />
+<line x1="36" y1="268" x2="284" y2="268" stroke="#C5D3E2" stroke-width="2" stroke-linecap="round" />
+<rect x="114" y="192" width="76" height="10" rx="4" fill="#D9E3EE" stroke="#9CB0C4" stroke-width="1.6" />
+<rect x="114" y="118" width="10" height="150" rx="4" fill="#D9E3EE" stroke="#9CB0C4" stroke-width="1.6" />
+<rect x="180" y="202" width="8" height="66" rx="3" fill="#D9E3EE" stroke="#9CB0C4" stroke-width="1.6" />
+<circle cx="148.0" cy="86.0" r="14.0" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.8" />
+<path d="M 161.0 184.4 Q 165.4 146.5 164.0 108.4 A 16.0 16.0 0 0 1 132.0 107.6 Q 128.6 145.5 131.0 183.6 A 15.0 15.0 0 0 1 161.0 184.4 Z" fill="#38BDF8" stroke="#38BDF8" stroke-width="1.6" />
+<path d="M 146.8 197.9 Q 175.6 202.7 205.0 201.4 A 9.5 9.5 0 0 1 207.0 182.6 Q 178.4 175.3 149.2 174.1 A 12.0 12.0 0 0 1 146.8 197.9 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 197.0 192.0 Q 195.7 226.0 199.5 260.0 A 6.5 6.5 0 0 1 212.5 260.0 Q 216.3 226.0 215.0 192.0 A 9.0 9.0 0 0 1 197.0 192.0 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 142.3 122.1 Q 154.5 140.7 169.5 157.2 A 5.5 5.5 0 0 1 178.5 150.8 Q 167.5 131.3 153.7 113.9 A 7.0 7.0 0 0 1 142.3 122.1 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 174.6 159.5 Q 193.7 158.3 212.5 154.5 A 4.5 4.5 0 0 1 211.5 145.5 Q 192.3 145.7 173.4 148.5 A 5.5 5.5 0 0 1 174.6 159.5 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 182.0 104.0 Q 208.0 104.0 214.0 128.0" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" /><path d="M 214.0 128.0 L 208.2 121.7 L 216.2 119.7 Z" fill="#38BDF8" />
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" rx="24" fill="#FAF8F4" />
+  <circle cx="160" cy="122" r="96" fill="#E8E1D5" stroke="#38BDF8" stroke-width="3" />
+  <circle cx="160" cy="122" r="88" fill="#FAF8F4" stroke="#D2C8B8" stroke-width="1.5" />
+  <!-- Dal bowl -->
+  <circle cx="122" cy="84" r="24" fill="#F2C14E" stroke="#38BDF8" stroke-width="2" />
+  <circle cx="118" cy="80" r="6" fill="#D97724" opacity="0.7" />
+  <!-- Sabzi bowl -->
+  <circle cx="198" cy="84" r="24" fill="#5D8C5A" stroke="#38BDF8" stroke-width="2" />
+  <circle cx="195" cy="82" r="5" fill="#F2C14E" />
+  <circle cx="204" cy="88" r="4" fill="#C94A38" />
+  <!-- Curd/Raita bowl -->
+  <circle cx="160" cy="64" r="19" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2" />
+  <circle cx="160" cy="64" r="5" fill="#5D8C5A" />
+  <!-- Rotis -->
+  <circle cx="126" cy="152" r="30" fill="#E5B976" stroke="#B6803B" stroke-width="2" />
+  <circle cx="134" cy="148" r="28" fill="#ECC78D" stroke="#B6803B" stroke-width="1.8" />
+  <!-- Rice mound -->
+  <ellipse cx="198" cy="148" rx="28" ry="22" fill="#FFFFFF" stroke="#D2C8B8" stroke-width="2" />
+  <circle cx="198" cy="145" r="4" fill="#F2C14E" />
+  <!-- Salad slices -->
+  <circle cx="162" cy="184" r="10" fill="#82B366" />
+  <circle cx="176" cy="182" r="9" fill="#D9534F" />
+</svg>

@@ -1,0 +1,4342 @@
+[
+  {
+    "id": "marching_in_place",
+    "name": "Marching in Place",
+    "category": "Warm-up exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Hip flexors",
+      "Quadriceps",
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Core stabilisers",
+      "Shoulders"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "hips",
+      "calves"
+    ],
+    "anatomySecondary": [
+      "core",
+      "shoulders"
+    ],
+    "pose": "marching",
+    "benefits": [
+      "Gently elevates heart rate and increases core muscle temperature",
+      "Prepares hip, knee, and ankle joints for structured movement",
+      "Promotes rhythmic arm-leg coordination"
+    ],
+    "startingPosition": "Stand tall with feet hip-width apart, shoulders relaxed, and arms bent comfortably at your sides.",
+    "executionInstructions": [
+      "Lift your right knee to a comfortable height while swinging your left arm forward.",
+      "Lower your foot softly to the floor, landing ball-to-heel.",
+      "Alternate immediately by lifting your left knee and swinging your right arm.",
+      "Maintain an upright posture and steady rhythmic pace throughout."
+    ],
+    "breathingInstructions": "Breathe steadily and naturally through the nose and mouth; avoid holding your breath.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 60,
+    "isTimeBased": true,
+    "restSeconds": 20,
+    "commonMistakes": [
+      "Rounding the upper back or looking down at the feet",
+      "Stomping heavily instead of landing softly",
+      "Lifting knees higher than comfortable hip mobility allows"
+    ],
+    "safetyPrecautions": [
+      "Keep a sturdy chair or wall nearby if balance feels uncertain",
+      "Reduce knee height if you experience hip or knee discomfort"
+    ],
+    "easierVariation": "Seated marching in place on a sturdy chair.",
+    "harderVariation": "High-knee brisk march with fuller overhead arm drive.",
+    "illustrationAsset": "assets/illustrations/exercises/marching_in_place.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Low-impact warm-up; lower knee lift height for acute hip or knee sensitivity.",
+    "goalTags": [
+      "cardiovascular",
+      "general_fitness",
+      "weight_management",
+      "mobility",
+      "balance"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 3.2
+  },
+  {
+    "id": "arm_swings_shoulder_rolls",
+    "name": "Arm Swings & Shoulder Rolls",
+    "category": "Warm-up exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Deltoids",
+      "Upper trapezius",
+      "Scapular stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Pectorals",
+      "Upper back"
+    ],
+    "bodyRegions": [
+      "Shoulders",
+      "Upper back",
+      "Neck"
+    ],
+    "anatomyPrimary": [
+      "shoulders",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "chest",
+      "arms"
+    ],
+    "pose": "arm_circles",
+    "benefits": [
+      "Lubricates the shoulder joint capsule before upper-body work",
+      "Releases upper trapezius and postural desk stiffness",
+      "Encourages healthy scapular upward rotation"
+    ],
+    "startingPosition": "Stand with feet shoulder-width apart, soft knees, and arms relaxed alongside your torso.",
+    "executionInstructions": [
+      "Roll both shoulders slowly up, back, and down in smooth circles for half the set.",
+      "Transition to gentle forward-and-back or small circular arm swings within a pain-free range.",
+      "Keep your ribcage stacked over your pelvis without arching your lower back.",
+      "Reverse the circle direction smoothly at the halfway mark."
+    ],
+    "breathingInstructions": "Inhale as shoulders lift and chest opens; exhale as shoulders glide down and back.",
+    "sets": 2,
+    "repetitions": 12,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Shrugging ears up aggressively and tensing the neck",
+      "Swinging arms too fast with momentum"
+    ],
+    "safetyPrecautions": [
+      "Keep circles small and below shoulder height if you have shoulder stiffness or impingement history"
+    ],
+    "easierVariation": "Shoulder shrugs and rolls only, keeping arms by your sides.",
+    "harderVariation": "Larger controlled cross-body chest openers.",
+    "illustrationAsset": "assets/illustrations/exercises/arm_swings_shoulder_rolls.svg",
+    "contraindications": [
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Restrict arc below 90 degrees if shoulder elevation triggers pinching.",
+    "goalTags": [
+      "mobility",
+      "flexibility",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.3
+  },
+  {
+    "id": "standing_trunk_twists",
+    "name": "Gentle Standing Trunk Twists",
+    "category": "Warm-up exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Obliques",
+      "Thoracic rotators"
+    ],
+    "secondaryMuscles": [
+      "Hips",
+      "Lower back"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Lower back",
+      "Hips"
+    ],
+    "anatomyPrimary": [
+      "core",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "hips",
+      "lower_back"
+    ],
+    "pose": "trunk_twist",
+    "benefits": [
+      "Warms up rotational mobility of the mid-back (thoracic spine)",
+      "Prepares core obliques for functional daily reaching and turning"
+    ],
+    "startingPosition": "Stand with feet slightly wider than hip-width, knees soft, arms bent lightly in front of your chest.",
+    "executionInstructions": [
+      "Gently brace your abdomen to keep your lower back supported.",
+      "Rotate your ribcage and shoulders smoothly to the right, allowing your back heel to pivot slightly.",
+      "Return to centre with control and rotate smoothly to the left.",
+      "Keep movement fluid rather than forcing end-range rotation."
+    ],
+    "breathingInstructions": "Exhale softly during each rotation; inhale as you return to centre.",
+    "sets": 2,
+    "repetitions": 14,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Wrenching the lower back instead of rotating through the mid-back and hips",
+      "Locking the knees rigidly"
+    ],
+    "safetyPrecautions": [
+      "Avoid forceful twisting if you have acute lower back sensitivity"
+    ],
+    "easierVariation": "Seated trunk rotations with hands across chest.",
+    "harderVariation": "Extended-arm rotational reach with light resistance band.",
+    "illustrationAsset": "assets/illustrations/exercises/standing_trunk_twists.svg",
+    "contraindications": [
+      "Lower back"
+    ],
+    "contraindicationNotes": "Perform slowly in a shallow arc if lumbar discomfort is present.",
+    "goalTags": [
+      "mobility",
+      "core",
+      "general_fitness",
+      "flexibility"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.4
+  },
+  {
+    "id": "knee_lifts_warm_up",
+    "name": "Alternating Knee Lifts",
+    "category": "Warm-up exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Hip flexors",
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Abdominals",
+      "Glutes"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "quads"
+    ],
+    "anatomySecondary": [
+      "core",
+      "glutes"
+    ],
+    "pose": "marching",
+    "benefits": [
+      "Activates hip flexors and standing-leg glute stabilisers",
+      "Improves dynamic single-leg transition readiness"
+    ],
+    "startingPosition": "Stand tall near a wall or chair back for light fingertip balance if desired.",
+    "executionInstructions": [
+      "Shift weight cleanly onto your left foot.",
+      "Lift your right knee up toward hip height without leaning backward.",
+      "Pause briefly at the top, then place your foot down softly.",
+      "Repeat on the opposite side."
+    ],
+    "breathingInstructions": "Exhale as you draw the knee upward; inhale as you lower.",
+    "sets": 2,
+    "repetitions": 16,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 20,
+    "commonMistakes": [
+      "Leaning the torso backward to hoist the knee higher",
+      "Letting the standing hip sag outward"
+    ],
+    "safetyPrecautions": [
+      "Use wall or chair support if single-leg stance feels wobbly"
+    ],
+    "easierVariation": "Low shin-height lifts while seated.",
+    "harderVariation": "Knee lift with opposite elbow reach toward thigh.",
+    "illustrationAsset": "assets/illustrations/exercises/knee_lifts_warm_up.svg",
+    "contraindications": [
+      "Hips"
+    ],
+    "contraindicationNotes": "Keep lift below 45 degrees if anterior hip pinching occurs.",
+    "goalTags": [
+      "mobility",
+      "balance",
+      "general_fitness",
+      "cardiovascular"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "toe_taps_heel_digs",
+    "name": "Dynamic Toe Taps & Heel Digs",
+    "category": "Warm-up exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Calves",
+      "Tibialis anterior",
+      "Quadriceps"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Ankle stabilisers"
+    ],
+    "bodyRegions": [
+      "Ankles",
+      "Knees",
+      "Hips"
+    ],
+    "anatomyPrimary": [
+      "calves",
+      "ankles"
+    ],
+    "anatomySecondary": [
+      "quads",
+      "hamstrings"
+    ],
+    "pose": "gentle_walk",
+    "benefits": [
+      "Warms lower-leg circulation and ankle dorsiflexion",
+      "Builds foot-strike awareness before walking or leg training"
+    ],
+    "startingPosition": "Stand tall with feet hip-width apart and soft knees.",
+    "executionInstructions": [
+      "Tap your right heel lightly forward on the floor while gently flexing your toes upward.",
+      "Return to centre and tap your left heel forward.",
+      "Perform alternating light toe taps out to each side for rhythm.",
+      "Keep weight centred over the standing leg."
+    ],
+    "breathingInstructions": "Breathe rhythmically and evenly throughout.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 45,
+    "isTimeBased": true,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Slamming the heel hard into the floor",
+      "Hunching the shoulders"
+    ],
+    "safetyPrecautions": [
+      "Wear supportive footwear or use a non-slip mat"
+    ],
+    "easierVariation": "Seated alternating heel-and-toe taps.",
+    "harderVariation": "Faster tempo taps combined with light bicep curls.",
+    "illustrationAsset": "assets/illustrations/exercises/toe_taps_heel_digs.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Very gentle; suitable across most joint profiles.",
+    "goalTags": [
+      "cardiovascular",
+      "balance",
+      "general_fitness",
+      "mobility"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.8
+  },
+  {
+    "id": "ankle_circles",
+    "name": "Ankle Circles",
+    "category": "Joint mobility",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair (optional)"
+    ],
+    "primaryMuscles": [
+      "Ankle dorsiflexors",
+      "Peroneals",
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Foot intrinsics"
+    ],
+    "bodyRegions": [
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "ankles",
+      "calves"
+    ],
+    "anatomySecondary": [
+      "quads"
+    ],
+    "pose": "ankle_circle",
+    "benefits": [
+      "Maintains multi-directional ankle range of motion",
+      "Supports smooth walking gait and squat depth"
+    ],
+    "startingPosition": "Sit upright or stand holding a sturdy chair back, lifting one foot slightly off the ground.",
+    "executionInstructions": [
+      "Keep your shin still and trace a slow, wide circle with your big toe.",
+      "Complete the clockwise circles smoothly without rushing.",
+      "Reverse direction counter-clockwise for the same count.",
+      "Switch legs and repeat."
+    ],
+    "breathingInstructions": "Relaxed, steady breathing.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 40,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Rotating the whole knee and hip instead of isolating the ankle",
+      "Rushing tiny circles instead of exploring full comfortable arc"
+    ],
+    "safetyPrecautions": [
+      "Sit down if standing balance causes tension",
+      "Stop if sharp ankle joint pain occurs"
+    ],
+    "easierVariation": "Seated ankle pumps (point and flex only).",
+    "harderVariation": "Standing unsupported ankle circles to challenge balance simultaneously.",
+    "illustrationAsset": "assets/illustrations/exercises/ankle_circles.svg",
+    "contraindications": [
+      "Ankles"
+    ],
+    "contraindicationNotes": "Use small gentle arcs if recovering from an ankle sprain.",
+    "goalTags": [
+      "mobility",
+      "balance",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 1.8
+  },
+  {
+    "id": "hip_circles",
+    "name": "Standing Hip Circles",
+    "category": "Joint mobility",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Hip rotators",
+      "Gluteus medius",
+      "Hip flexors"
+    ],
+    "secondaryMuscles": [
+      "Lower back",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "core",
+      "lower_back"
+    ],
+    "pose": "hip_circle",
+    "benefits": [
+      "Reduces stiffness around the hip joint capsule",
+      "Encourages pelvic awareness and lower-body fluidity"
+    ],
+    "startingPosition": "Stand with feet slightly wider than shoulder-width and hands resting lightly on your hips.",
+    "executionInstructions": [
+      "Soften your knees slightly and keep your head relatively level.",
+      "Guide your hips in a smooth circle: forward, right, back, and left.",
+      "Complete slow circles in one direction, then reverse."
+    ],
+    "breathingInstructions": "Steady, unhurried breaths.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Swinging the upper shoulders wildly instead of moving from the pelvis",
+      "Forcing an uncomfortable pinch in the lower back"
+    ],
+    "safetyPrecautions": [
+      "Keep circle radius modest if lower back or hip stiffness is present"
+    ],
+    "easierVariation": "Smaller pelvic tilts forward and back while seated.",
+    "harderVariation": "Single-leg controlled hip CARs (controlled articular rotations) holding a wall.",
+    "illustrationAsset": "assets/illustrations/exercises/hip_circles.svg",
+    "contraindications": [
+      "Hips",
+      "Lower back"
+    ],
+    "contraindicationNotes": "Reduce range if sharp groin or lumbar pinching appears.",
+    "goalTags": [
+      "mobility",
+      "flexibility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.0
+  },
+  {
+    "id": "cat_cow",
+    "name": "Cat-Cow Spinal Flow",
+    "category": "Joint mobility",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Spinal erectors",
+      "Abdominals"
+    ],
+    "secondaryMuscles": [
+      "Upper back",
+      "Shoulders",
+      "Neck"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Lower back",
+      "Neck",
+      "Wrists"
+    ],
+    "anatomyPrimary": [
+      "lower_back",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "core",
+      "shoulders"
+    ],
+    "pose": "cat_cow",
+    "benefits": [
+      "Gently mobilises thoracic and lumbar spinal segments",
+      "Relieves postural stiffness from prolonged sitting"
+    ],
+    "startingPosition": "Start on hands and knees with wrists under shoulders and knees under hips on a cushioned mat.",
+    "executionInstructions": [
+      "Inhale as you gently soften your belly toward the mat, lift your chest forward, and gaze slightly ahead (Cow).",
+      "Exhale as you press gently through your palms, round your mid-back toward the ceiling, and tuck your chin lightly (Cat).",
+      "Flow smoothly between both positions at the pace of your breath."
+    ],
+    "breathingInstructions": "Inhale on Cow arch; exhale slowly on Cat round.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 20,
+    "commonMistakes": [
+      "Dropping the lower back aggressively instead of moving evenly through the whole spine",
+      "Locking elbows rigidly"
+    ],
+    "safetyPrecautions": [
+      "Fold a towel under knees for comfort, or perform seated with hands on thighs if wrists or knees are sensitive"
+    ],
+    "easierVariation": "Seated Cat-Cow on a chair with hands resting on knees.",
+    "harderVariation": "Thread-the-needle thoracic reach added between Cat-Cow reps.",
+    "illustrationAsset": "assets/illustrations/exercises/cat_cow.svg",
+    "contraindications": [
+      "Wrists",
+      "Knees"
+    ],
+    "contraindicationNotes": "Use seated variation or forearm support if wrists or knees are uncomfortable.",
+    "goalTags": [
+      "mobility",
+      "flexibility",
+      "core",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.2
+  },
+  {
+    "id": "thoracic_rotations",
+    "name": "Thoracic Rotations",
+    "category": "Joint mobility",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair or Mat"
+    ],
+    "primaryMuscles": [
+      "Thoracic spine rotators",
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Posterior deltoids",
+      "Rhomboids"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "upper_back",
+      "core"
+    ],
+    "anatomySecondary": [
+      "shoulders"
+    ],
+    "pose": "seated_chair",
+    "benefits": [
+      "Restores mid-back rotation needed for healthy overhead arm reach",
+      "Reduces compensatory twisting in the neck and lower back"
+    ],
+    "startingPosition": "Sit upright near the front edge of a chair with knees level and hands lightly behind your ears or across your chest.",
+    "executionInstructions": [
+      "Lengthen your spine tall and keep your knees and hips facing forward.",
+      "Rotate your upper torso slowly to the right as far as comfortable.",
+      "Pause for one full breath, return to centre, and rotate to the left."
+    ],
+    "breathingInstructions": "Inhale tall at centre; exhale gently as you rotate.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Pulling on the back of the head with the hands",
+      "Letting the knees shift side-to-side to fake extra rotation"
+    ],
+    "safetyPrecautions": [
+      "Keep hands crossed over chest if shoulder stiffness makes behind-ear placement tight"
+    ],
+    "easierVariation": "Hands crossed across chest with shallow, comfortable turns.",
+    "harderVariation": "Quadruped thoracic open-book rotation on mat.",
+    "illustrationAsset": "assets/illustrations/exercises/thoracic_rotations.svg",
+    "contraindications": [
+      "Upper back"
+    ],
+    "contraindicationNotes": "Move strictly within a pain-free arc.",
+    "goalTags": [
+      "mobility",
+      "flexibility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.0
+  },
+  {
+    "id": "wrist_elbow_mobility",
+    "name": "Wrist & Elbow Mobility Flows",
+    "category": "Joint mobility",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Forearm flexors",
+      "Forearm extensors"
+    ],
+    "secondaryMuscles": [
+      "Biceps",
+      "Triceps"
+    ],
+    "bodyRegions": [
+      "Wrists",
+      "Elbows",
+      "Arms"
+    ],
+    "anatomyPrimary": [
+      "wrists",
+      "arms"
+    ],
+    "anatomySecondary": [
+      "shoulders"
+    ],
+    "pose": "arm_circles",
+    "benefits": [
+      "Relieves forearm tightness from typing or gripping",
+      "Prepares wrists for floor, plank, or band work"
+    ],
+    "startingPosition": "Stand or sit tall with elbows tucked softly near your sides at 90 degrees.",
+    "executionInstructions": [
+      "Open and close your fingers gently 5 times.",
+      "Rotate both wrists slowly in circles in each direction.",
+      "Turn palms smoothly up (supination) and down (pronation) while bending and straightening elbows smoothly."
+    ],
+    "breathingInstructions": "Relaxed normal breathing.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 40,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Tensing the shoulders up toward the neck",
+      "Forcing extreme wrist flexion past comfort"
+    ],
+    "safetyPrecautions": [
+      "Keep movement light and non-weight-bearing if wrists are irritated"
+    ],
+    "easierVariation": "Perform one arm at a time supported on a tabletop.",
+    "harderVariation": "Gentle quadruped tabletop wrist rocks.",
+    "illustrationAsset": "assets/illustrations/exercises/wrist_elbow_mobility.svg",
+    "contraindications": [
+      "Wrists",
+      "Elbows"
+    ],
+    "contraindicationNotes": "Avoid end-range wrist loading if carpal discomfort exists.",
+    "goalTags": [
+      "mobility",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 1.6
+  },
+  {
+    "id": "leg_swings_forward",
+    "name": "Supported Forward Leg Swings",
+    "category": "Dynamic stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Wall or Chair"
+    ],
+    "primaryMuscles": [
+      "Hamstrings",
+      "Hip flexors"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "hamstrings",
+      "hips"
+    ],
+    "anatomySecondary": [
+      "glutes",
+      "quads"
+    ],
+    "pose": "hip_abduction",
+    "benefits": [
+      "Dynamically lengthens hamstrings and front hip flexors",
+      "Improves stride comfort before walking or lower-body strength work"
+    ],
+    "startingPosition": "Stand sideways next to a wall or sturdy chair back, placing your inside hand firmly on it for balance.",
+    "executionInstructions": [
+      "Keep your torso upright and abdominal muscles lightly engaged.",
+      "Swing your outside leg forward to a comfortable height, then smoothly backward.",
+      "Avoid rounding or arching your lower back at either end of the swing.",
+      "Complete all repetitions on one side before turning to switch legs."
+    ],
+    "breathingInstructions": "Exhale as leg swings forward; inhale as it sweeps back.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Kicking too aggressively and snapping the lower back",
+      "Bouncing up onto the toes of the standing foot"
+    ],
+    "safetyPrecautions": [
+      "Start with small pendulum swings and gradually increase height only within comfort"
+    ],
+    "easierVariation": "Slow heel-tap forward and toe-tap backward without lifting high.",
+    "harderVariation": "Greater controlled swing arc paired with lateral leg swings.",
+    "illustrationAsset": "assets/illustrations/exercises/leg_swings_forward.svg",
+    "contraindications": [
+      "Hips",
+      "Lower back"
+    ],
+    "contraindicationNotes": "Keep arc low and controlled if hamstring or lumbar tightness is high.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "athletic",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.6
+  },
+  {
+    "id": "world_greatest_stretch_mod",
+    "name": "Modified Lunge & Reach",
+    "category": "Dynamic stretching",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Hip flexors",
+      "Thoracic spine",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Upper back",
+      "Shoulders",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "quads",
+      "glutes"
+    ],
+    "pose": "hip_flexor_stretch",
+    "benefits": [
+      "Combines hip flexor opening with gentle upper-back rotation",
+      "Efficiently prepares multiple joints for athletic or strength sessions"
+    ],
+    "startingPosition": "Step your right foot forward into a comfortable shallow lunge, hands on hips or front thigh.",
+    "executionInstructions": [
+      "Gently sink hips forward 2\u20133 cm until you feel a mild stretch in the front of the back hip.",
+      "Reach your left arm smoothly upward and slightly across, opening your chest.",
+      "Step back to standing and alternate sides."
+    ],
+    "breathingInstructions": "Inhale as you reach overhead; exhale as you step back.",
+    "sets": 2,
+    "repetitions": 8,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 20,
+    "commonMistakes": [
+      "Over-arching the lower back when reaching overhead",
+      "Allowing front knee to cave inward"
+    ],
+    "safetyPrecautions": [
+      "Hold a wall or chair with one hand if balance feels unsteady",
+      "Reduce lunge depth if knees feel strained"
+    ],
+    "easierVariation": "Smaller staggered-stance weight shift without overhead arm reach.",
+    "harderVariation": "Deep runner's lunge with hands on mat and full thoracic rotation.",
+    "illustrationAsset": "assets/illustrations/exercises/world_greatest_stretch_mod.svg",
+    "contraindications": [
+      "Knees",
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Keep stride short for sensitive knees and omit overhead reach if shoulders hurt.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "athletic",
+      "functional"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "dynamic_chest_opener",
+    "name": "Dynamic Chest & Upper Back Opener",
+    "category": "Dynamic stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Pectorals",
+      "Rhomboids",
+      "Posterior deltoids"
+    ],
+    "secondaryMuscles": [
+      "Upper back",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Shoulders",
+      "Upper back"
+    ],
+    "anatomyPrimary": [
+      "chest",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "shoulders"
+    ],
+    "pose": "band_pull_apart",
+    "benefits": [
+      "Counters rounded-shoulder posture from screens and driving",
+      "Activates upper-back postural muscles dynamically"
+    ],
+    "startingPosition": "Stand tall with arms extended forward at chest height, palms facing each other.",
+    "executionInstructions": [
+      "Sweep both arms wide open to the sides in a smooth 'T' shape, gently squeezing shoulder blades together.",
+      "Keep shoulders relaxed down away from your ears.",
+      "Return arms smoothly to the front in a relaxed hug motion, then repeat."
+    ],
+    "breathingInstructions": "Inhale deeply as arms open wide; exhale as arms return forward.",
+    "sets": 2,
+    "repetitions": 12,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Flinging arms back fast using momentum",
+      "Flaring ribs forward to fake extra shoulder motion"
+    ],
+    "safetyPrecautions": [
+      "Keep elbows softly bent if straight-arm motion tugs on the front shoulder"
+    ],
+    "easierVariation": "Goalpost elbow squeezes with elbows bent 90 degrees.",
+    "harderVariation": "Hold a light resistance band for continuous upper-back tension.",
+    "illustrationAsset": "assets/illustrations/exercises/dynamic_chest_opener.svg",
+    "contraindications": [
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Limit backward arm sweep to neutral torso plane if anterior shoulder pain exists.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.2
+  },
+  {
+    "id": "inchworm_walkout",
+    "name": "Controlled Forward Reach & Walkout",
+    "category": "Dynamic stretching",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Exercise mat (optional)"
+    ],
+    "primaryMuscles": [
+      "Hamstrings",
+      "Core stabilisers",
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Lower back"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back",
+      "Shoulders",
+      "Wrists"
+    ],
+    "anatomyPrimary": [
+      "hamstrings",
+      "core"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "calves"
+    ],
+    "pose": "modified_plank",
+    "benefits": [
+      "Mobilises posterior chain while engaging core and shoulder stability",
+      "Teaches controlled hip hinge mechanics"
+    ],
+    "startingPosition": "Stand tall at the back of your mat with feet hip-width apart.",
+    "executionInstructions": [
+      "Hinge at your hips and bend your knees generously until palms reach a raised bench or the mat.",
+      "Walk hands forward smoothly into an incline or high plank position.",
+      "Pause 1 second with ribs braced, then walk hands back toward feet and stand tall."
+    ],
+    "breathingInstructions": "Exhale as you walk out; inhale as you walk back and rise.",
+    "sets": 2,
+    "repetitions": 6,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 25,
+    "commonMistakes": [
+      "Allowing hips to sag below shoulder line in the plank",
+      "Keeping knees locked when hamstrings are tight"
+    ],
+    "safetyPrecautions": [
+      "Perform walkouts onto a sturdy bench or wall if floor transition causes dizziness or wrist strain"
+    ],
+    "easierVariation": "Stand-to-countertop hinge & plank hold.",
+    "harderVariation": "Full straight-leg walkout with a controlled push-up at the bottom.",
+    "illustrationAsset": "assets/illustrations/exercises/inchworm_walkout.svg",
+    "contraindications": [
+      "Wrists",
+      "Shoulders",
+      "Lower back"
+    ],
+    "contraindicationNotes": "Substitute countertop hinge if wrists, shoulders, or blood-pressure transitions are sensitive.",
+    "goalTags": [
+      "flexibility",
+      "core",
+      "athletic",
+      "strength"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.5
+  },
+  {
+    "id": "side_bends_reach",
+    "name": "Overhead Side Bend Reach",
+    "category": "Dynamic stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Obliques",
+      "Quadratus lumborum",
+      "Latissimus dorsi"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Upper back"
+    ],
+    "bodyRegions": [
+      "Lower back",
+      "Upper back",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "core",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "lower_back"
+    ],
+    "pose": "side_bend",
+    "benefits": [
+      "Opens lateral ribcage and waist tissues",
+      "Supports easier breathing mechanics and lateral trunk flexibility"
+    ],
+    "startingPosition": "Stand or sit tall with feet grounded hip-width apart.",
+    "executionInstructions": [
+      "Reach your right arm comfortably up beside your ear (or hand on shoulder if preferred).",
+      "Gently arc your torso to the left, keeping both feet evenly weighted.",
+      "Return smoothly to upright and switch sides."
+    ],
+    "breathingInstructions": "Inhale to lengthen upward; exhale softly into the side arc.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Collapsing forward instead of bending purely to the side",
+      "Shifting all weight onto one foot"
+    ],
+    "safetyPrecautions": [
+      "Keep the reaching hand on your shoulder or hip if overhead elevation irritates your shoulder"
+    ],
+    "easierVariation": "Seated side bend with hands resting on thighs.",
+    "harderVariation": "Hold each side arc for 3 slow breaths.",
+    "illustrationAsset": "assets/illustrations/exercises/side_bends_reach.svg",
+    "contraindications": [
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Keep hand at shoulder or waist level if overhead reach triggers shoulder pain.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.0
+  },
+  {
+    "id": "hamstring_stretch",
+    "name": "Seated Hamstring Stretch",
+    "category": "Static stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair or Mat"
+    ],
+    "primaryMuscles": [
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Lower back"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "hamstrings"
+    ],
+    "anatomySecondary": [
+      "calves",
+      "lower_back"
+    ],
+    "pose": "hamstring_stretch",
+    "benefits": [
+      "Eases posterior thigh tightness after walking or leg training",
+      "Supports pelvic neutrality during bending and sitting"
+    ],
+    "startingPosition": "Sit upright on the front third of a sturdy chair with one leg extended forward, heel on the floor and toes pointing up.",
+    "executionInstructions": [
+      "Keep your spine tall and hinge gently forward from the hips (not by rounding your back).",
+      "Stop as soon as you feel a mild, comfortable stretch along the back of the extended thigh.",
+      "Hold steadily without bouncing, then switch legs."
+    ],
+    "breathingInstructions": "Slow, deep breaths; allow tension to soften with each exhale.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 30,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Rounding the lower back and reaching aggressively for the toes",
+      "Bouncing up and down into the stretch"
+    ],
+    "safetyPrecautions": [
+      "Keep a micro-bend in the extended knee; stretch should feel mild, never sharp behind the knee"
+    ],
+    "easierVariation": "Keep the knee slightly more bent and hinge less far forward.",
+    "harderVariation": "Supine strap hamstring stretch lying on mat.",
+    "illustrationAsset": "assets/illustrations/exercises/hamstring_stretch.svg",
+    "contraindications": [
+      "Lower back"
+    ],
+    "contraindicationNotes": "Avoid rounding lumbar spine; maintain upright hip hinge.",
+    "goalTags": [
+      "flexibility",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 1.6
+  },
+  {
+    "id": "calf_stretch",
+    "name": "Wall Calf Stretch",
+    "category": "Static stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Wall"
+    ],
+    "primaryMuscles": [
+      "Gastrocnemius",
+      "Soleus (calves)"
+    ],
+    "secondaryMuscles": [
+      "Achilles complex",
+      "Ankle flexors"
+    ],
+    "bodyRegions": [
+      "Ankles",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "calves"
+    ],
+    "anatomySecondary": [
+      "ankles",
+      "hamstrings"
+    ],
+    "pose": "calf_stretch",
+    "benefits": [
+      "Relieves lower-leg tension from walking, standing, or calf raises",
+      "Supports comfortable ankle dorsiflexion"
+    ],
+    "startingPosition": "Face a wall at arm's length, placing both palms lightly on the wall at shoulder height.",
+    "executionInstructions": [
+      "Step your right foot back about 40\u201350 cm, keeping the heel pressed gently down and toes pointing straight ahead.",
+      "Bend your front left knee slightly while leaning smoothly toward the wall until you feel a mild stretch in your back calf.",
+      "Hold calmly, then switch legs."
+    ],
+    "breathingInstructions": "Slow, calm nasal breathing throughout the hold.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 30,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Turning the back foot outward so the arch collapses",
+      "Lifting the back heel off the floor"
+    ],
+    "safetyPrecautions": [
+      "Step closer to the wall for a gentler angle if Achilles or calf tightness feels intense"
+    ],
+    "easierVariation": "Seated towel calf stretch on a chair.",
+    "harderVariation": "Slightly bend the back knee as well to target the deeper soleus muscle.",
+    "illustrationAsset": "assets/illustrations/exercises/calf_stretch.svg",
+    "contraindications": [
+      "Ankles"
+    ],
+    "contraindicationNotes": "Keep intensity gentle if Achilles tendon soreness is present.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 1.6
+  },
+  {
+    "id": "hip_flexor_stretch",
+    "name": "Standing Hip Flexor Stretch",
+    "category": "Static stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair or Wall (optional)"
+    ],
+    "primaryMuscles": [
+      "Iliopsoas",
+      "Rectus femoris (hip flexors)"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "quads"
+    ],
+    "anatomySecondary": [
+      "glutes",
+      "core"
+    ],
+    "pose": "hip_flexor_stretch",
+    "benefits": [
+      "Eases front-hip stiffness caused by prolonged sitting",
+      "Helps restore comfortable upright hip extension during walking"
+    ],
+    "startingPosition": "Stand in a modest split stance holding a chair or wall lightly if needed, back heel slightly lifted.",
+    "executionInstructions": [
+      "Gently tuck your tailbone slightly under (posterior pelvic tilt) and squeeze the glute of your back leg.",
+      "Shift weight forward a few centimetres onto your front knee while keeping your torso tall.",
+      "Hold when a mild stretch appears at the front of the back hip, then switch sides."
+    ],
+    "breathingInstructions": "Breathe smoothly and evenly without arching your back.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 30,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Hyperextending the lower back instead of tucking the pelvis slightly",
+      "Taking an overly wide stance that stresses the knee"
+    ],
+    "safetyPrecautions": [
+      "Use standing split stance rather than kneeling if knees are sensitive"
+    ],
+    "easierVariation": "Shortened stance standing stretch next to a counter.",
+    "harderVariation": "Half-kneeling hip flexor stretch on a cushioned mat.",
+    "illustrationAsset": "assets/illustrations/exercises/hip_flexor_stretch.svg",
+    "contraindications": [
+      "Knees"
+    ],
+    "contraindicationNotes": "Prefer standing split-stance over kneeling on hard surfaces for knee comfort.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 1.8
+  },
+  {
+    "id": "chest_doorway_stretch",
+    "name": "Gentle Chest & Anterior Shoulder Stretch",
+    "category": "Static stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Doorframe or Wall"
+    ],
+    "primaryMuscles": [
+      "Pectoralis major",
+      "Anterior deltoid"
+    ],
+    "secondaryMuscles": [
+      "Biceps"
+    ],
+    "bodyRegions": [
+      "Shoulders",
+      "Upper back"
+    ],
+    "anatomyPrimary": [
+      "chest",
+      "shoulders"
+    ],
+    "anatomySecondary": [
+      "arms"
+    ],
+    "pose": "wall_pushup",
+    "benefits": [
+      "Gently lengthens tight chest muscles to support upright posture",
+      "Reduces forward-shoulder pull after desk work or pushing exercises"
+    ],
+    "startingPosition": "Stand next to a wall or open doorway with one forearm resting vertically against the frame, elbow slightly below shoulder height.",
+    "executionInstructions": [
+      "Step gently forward with the foot closest to the wall until you feel a light opening across the front of your chest.",
+      "Keep your ribcage down and avoid twisting forcefully.",
+      "Hold calmly, then switch sides."
+    ],
+    "breathingInstructions": "Inhale gently into the upper chest; exhale to soften shoulders down.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 25,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Raising the elbow above shoulder height when the shoulder joint is stiff",
+      "Leaning aggressively into the joint capsule"
+    ],
+    "safetyPrecautions": [
+      "Do not force into sharp anterior shoulder discomfort; keep elbow lower than shoulder height"
+    ],
+    "easierVariation": "Seated hands-behind-hips gentle chest lift.",
+    "harderVariation": "Bilateral doorframe stretch with staggered stance.",
+    "illustrationAsset": "assets/illustrations/exercises/chest_doorway_stretch.svg",
+    "contraindications": [
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Avoid aggressive doorway stretches if anterior shoulder instability or chronic shoulder stiffness is reported.",
+    "goalTags": [
+      "flexibility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 1.5
+  },
+  {
+    "id": "upper_trapezius_neck_stretch",
+    "name": "Gentle Neck Side-Tilt Stretch",
+    "category": "Static stretching",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair (optional)"
+    ],
+    "primaryMuscles": [
+      "Upper trapezius",
+      "Lateral neck flexors"
+    ],
+    "secondaryMuscles": [
+      "Levator scapulae"
+    ],
+    "bodyRegions": [
+      "Neck",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "neck"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "upper_back"
+    ],
+    "pose": "seated_chair",
+    "benefits": [
+      "Eases everyday upper-shoulder and neck tension",
+      "Promotes relaxation during cool-down or posture breaks"
+    ],
+    "startingPosition": "Sit upright with shoulders relaxed down away from your ears and gaze straight ahead.",
+    "executionInstructions": [
+      "Gently tilt your right ear toward your right shoulder without lifting your left shoulder.",
+      "Hold lightly using gravity alone\u2014do not pull firmly on your head.",
+      "Return slowly to upright and repeat on the left side."
+    ],
+    "breathingInstructions": "Long, calm exhalations to relax shoulder tension.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 20,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Pulling forcefully on the side of the head",
+      "Hunching the opposite shoulder upward"
+    ],
+    "safetyPrecautions": [
+      "Stop immediately if tingling, dizziness, or radiating pain occurs"
+    ],
+    "easierVariation": "Smaller head tilt held for 10\u201315 seconds.",
+    "harderVariation": "Slightly depress opposite palm toward the floor for a mild stretch.",
+    "illustrationAsset": "assets/illustrations/exercises/upper_trapezius_neck_stretch.svg",
+    "contraindications": [
+      "Neck"
+    ],
+    "contraindicationNotes": "Avoid passive pulling if cervical radiculopathy or acute neck pain is present.",
+    "goalTags": [
+      "flexibility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 1.4
+  },
+  {
+    "id": "bird_dog",
+    "name": "Bird Dog",
+    "category": "Core stability",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Deep core stabilisers",
+      "Glutes",
+      "Back extensors"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Hamstrings"
+    ],
+    "bodyRegions": [
+      "Lower back",
+      "Hips",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "core",
+      "glutes",
+      "lower_back"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "hamstrings"
+    ],
+    "pose": "bird_dog",
+    "benefits": [
+      "Builds anti-rotation core and spinal stability without spinal flexion load",
+      "Strengthens coordinated hip-to-shoulder cross-body control"
+    ],
+    "startingPosition": "Kneel on all fours with hands under shoulders, knees under hips, and spine neutral.",
+    "executionInstructions": [
+      "Lightly brace your abdomen as if preparing for a gentle tap.",
+      "Slowly extend your right arm forward and your left leg straight back until roughly parallel with the floor.",
+      "Pause 2 seconds without letting your lower back sag or hips twist.",
+      "Return smoothly to start and alternate sides."
+    ],
+    "breathingInstructions": "Exhale steadily as you extend; inhale as you return.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Lifting the back leg too high and arching the lower back",
+      "Dropping one hip toward the floor"
+    ],
+    "safetyPrecautions": [
+      "Pad knees with a folded mat or perform standing leaning against a counter if kneeling is uncomfortable"
+    ],
+    "easierVariation": "Extend only one leg back along the floor (slide toe), keeping both hands down.",
+    "harderVariation": "Hold each extension for 5 seconds or perform slow elbow-to-knee draws under torso.",
+    "illustrationAsset": "assets/illustrations/exercises/bird_dog.svg",
+    "contraindications": [
+      "Wrists",
+      "Knees"
+    ],
+    "contraindicationNotes": "Use fist/forearm support for wrists or standing countertop Bird Dog for knee comfort.",
+    "goalTags": [
+      "core",
+      "strength",
+      "balance",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "dead_bug",
+    "name": "Dead Bug",
+    "category": "Core stability",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Transverse abdominis",
+      "Rectus abdominis"
+    ],
+    "secondaryMuscles": [
+      "Hip flexors",
+      "Anterior shoulders"
+    ],
+    "bodyRegions": [
+      "Lower back",
+      "Hips"
+    ],
+    "anatomyPrimary": [
+      "core"
+    ],
+    "anatomySecondary": [
+      "hips",
+      "shoulders"
+    ],
+    "pose": "dead_bug",
+    "benefits": [
+      "Trains deep anterior core bracing while keeping the lower back supported on the floor",
+      "Improves limb independence and pelvic control"
+    ],
+    "startingPosition": "Lie on your back with knees bent 90 degrees over hips (shins parallel to floor) and arms pointing straight toward the ceiling.",
+    "executionInstructions": [
+      "Gently press your lower back toward the mat so there is no excessive arch.",
+      "Slowly lower your right arm overhead and straighten your left leg toward the floor without letting your lower back lift.",
+      "Return smoothly to centre and repeat with the opposite arm and leg."
+    ],
+    "breathingInstructions": "Exhale fully through pursed lips as arm and leg extend; inhale as they return.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Letting the lower back arch off the mat as the leg lowers",
+      "Holding the breath"
+    ],
+    "safetyPrecautions": [
+      "Keep the extending leg higher (45 degrees) rather than near the floor if lower back begins to arch"
+    ],
+    "easierVariation": "March one heel to the floor at a time while arms remain still.",
+    "harderVariation": "Lower both legs closer to the mat with a slow 3-second tempo.",
+    "illustrationAsset": "assets/illustrations/exercises/dead_bug.svg",
+    "contraindications": [
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Keep arms at chest or lightly on ribs if overhead reach bothers shoulders.",
+    "goalTags": [
+      "core",
+      "strength",
+      "balance",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.8
+  },
+  {
+    "id": "modified_plank",
+    "name": "Modified Incline / Knee Plank",
+    "category": "Core stability",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Bench, Counter, or Mat"
+    ],
+    "primaryMuscles": [
+      "Abdominals",
+      "Deep core stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Glutes",
+      "Upper back"
+    ],
+    "bodyRegions": [
+      "Shoulders",
+      "Lower back",
+      "Wrists"
+    ],
+    "anatomyPrimary": [
+      "core"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "glutes"
+    ],
+    "pose": "modified_plank",
+    "benefits": [
+      "Develops full-trunk isometric endurance safely",
+      "Reinforces neutral posture from head to hips"
+    ],
+    "startingPosition": "Place forearms or hands on a sturdy bench/counter (or forearms on mat from knees) with body forming a straight line.",
+    "executionInstructions": [
+      "Draw shoulder blades gently down and away from ears.",
+      "Lightly squeeze glutes and brace your midsection as if zipping up snug trousers.",
+      "Hold steady alignment without letting hips sag or pike upward."
+    ],
+    "breathingInstructions": "Breathe steadily behind a gentle core brace; never hold your breath.",
+    "sets": 3,
+    "repetitions": null,
+    "durationSeconds": 25,
+    "isTimeBased": true,
+    "restSeconds": 35,
+    "commonMistakes": [
+      "Sagging the lower back toward the floor",
+      "Looking far up and straining the neck"
+    ],
+    "safetyPrecautions": [
+      "Choose a higher incline (wall or kitchen counter) if shoulder or wrist discomfort arises"
+    ],
+    "easierVariation": "Wall forearm plank for 15\u201320 seconds.",
+    "harderVariation": "Full straight-leg forearm plank on floor for 30\u201345 seconds.",
+    "illustrationAsset": "assets/illustrations/exercises/modified_plank.svg",
+    "contraindications": [
+      "Shoulders",
+      "Wrists"
+    ],
+    "contraindicationNotes": "Use elevated wall/counter incline if shoulders or wrists are limited.",
+    "goalTags": [
+      "core",
+      "strength",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "glute_bridge_march",
+    "name": "Core-Engaged Bridge March",
+    "category": "Core stability",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Core stabilisers",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Hip flexors"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "core",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "hamstrings",
+      "hips"
+    ],
+    "pose": "bridge_march",
+    "benefits": [
+      "Challenges rotational pelvic stability while maintaining hip extension",
+      "Integrates core bracing with posterior-chain strength"
+    ],
+    "startingPosition": "Lie on your back with knees bent, feet flat hip-width apart, and lift hips into a comfortable Glute Bridge.",
+    "executionInstructions": [
+      "Brace your abdomen and keep both hip bones level.",
+      "Slowly lift one foot 5\u20138 cm off the mat without letting the opposite hip drop.",
+      "Place the foot down softly and alternate legs while holding the bridge."
+    ],
+    "breathingInstructions": "Exhale each time you lift a foot; inhale as you place it down.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 35,
+    "commonMistakes": [
+      "Dropping one side of the pelvis when lifting the foot",
+      "Pushing excessively into the lower back instead of glutes"
+    ],
+    "safetyPrecautions": [
+      "Lower hips briefly between reps if hamstrings cramp or lower back fatigues"
+    ],
+    "easierVariation": "Standard two-foot Glute Bridge hold.",
+    "harderVariation": "Single-leg Glute Bridge pulses.",
+    "illustrationAsset": "assets/illustrations/exercises/glute_bridge_march.svg",
+    "contraindications": [
+      "Lower back"
+    ],
+    "contraindicationNotes": "Regress to standard Glute Bridge if pelvic control is lost.",
+    "goalTags": [
+      "core",
+      "strength",
+      "balance",
+      "athletic"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.2
+  },
+  {
+    "id": "pallof_band_hold",
+    "name": "Band Anti-Rotation Core Hold",
+    "category": "Core stability",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Resistance band"
+    ],
+    "primaryMuscles": [
+      "Obliques",
+      "Transverse abdominis"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Glutes"
+    ],
+    "bodyRegions": [
+      "Lower back",
+      "Shoulders",
+      "Hips"
+    ],
+    "anatomyPrimary": [
+      "core"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "glutes"
+    ],
+    "pose": "trunk_twist",
+    "benefits": [
+      "Builds rotational resistance strength protecting the spine during daily tasks",
+      "Engages core without neck or hip flexor strain"
+    ],
+    "startingPosition": "Anchor a resistance band at chest height to a sturdy post, stand sideways, and hold the handle at the centre of your chest with both hands.",
+    "executionInstructions": [
+      "Step sideways slightly to create light tension in the band.",
+      "Press hands straight forward in front of your sternum without letting the band twist your torso.",
+      "Hold for 3\u20135 seconds, return hands to chest, and repeat before switching sides."
+    ],
+    "breathingInstructions": "Exhale smoothly while pressing out and holding.",
+    "sets": 2,
+    "repetitions": 8,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Using too heavy a band and twisting toward the anchor",
+      "Hunching shoulders upward"
+    ],
+    "safetyPrecautions": [
+      "Verify the band anchor is completely secure before stepping out"
+    ],
+    "easierVariation": "Isometric standing core brace with lighter band tension.",
+    "harderVariation": "Perform in a split-stance or tall-kneeling position.",
+    "illustrationAsset": "assets/illustrations/exercises/pallof_band_hold.svg",
+    "contraindications": [
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Keep elbows bent slightly if extended-arm hold feels heavy on shoulders.",
+    "goalTags": [
+      "core",
+      "strength",
+      "athletic",
+      "balance"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.9
+  },
+  {
+    "id": "chair_squats",
+    "name": "Chair Squats",
+    "category": "Lower-body strength",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Sturdy chair"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Core stabilisers",
+      "Calves"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "hamstrings",
+      "core",
+      "calves"
+    ],
+    "pose": "chair_squat",
+    "benefits": [
+      "Builds foundational lower-body strength for stairs and daily transfers",
+      "Provides a consistent depth target via the chair"
+    ],
+    "startingPosition": "Stand just in front of a sturdy chair with feet slightly wider than hip-width and toes turned slightly out.",
+    "executionInstructions": [
+      "Reach arms forward for balance, hinge hips backward, and bend knees smoothly.",
+      "Lower under control until your glutes lightly tap the chair seat (avoid plopping down).",
+      "Press evenly through your whole foot to stand tall, squeezing glutes gently at the top."
+    ],
+    "breathingInstructions": "Inhale on the way down; exhale as you drive upward.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 45,
+    "commonMistakes": [
+      "Letting knees collapse inward toward each other",
+      "Dropping abruptly onto the chair instead of controlling the descent"
+    ],
+    "safetyPrecautions": [
+      "Place chair against a wall so it cannot slide backward",
+      "Use a taller cushion on the seat if deep knee flexion is uncomfortable"
+    ],
+    "easierVariation": "Higher seat cushion or partial-depth squat holding a countertop.",
+    "harderVariation": "Free bodyweight squat with a 2-second pause at the bottom.",
+    "illustrationAsset": "assets/illustrations/exercises/chair_squats.svg",
+    "contraindications": [
+      "Knees"
+    ],
+    "contraindicationNotes": "Raise seat height or reduce depth if anterior knee pain occurs.",
+    "goalTags": [
+      "strength",
+      "functional",
+      "weight_management",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.8
+  },
+  {
+    "id": "glute_bridges",
+    "name": "Glute Bridges",
+    "category": "Lower-body strength",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Gluteus maximus",
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Core stabilisers",
+      "Lower back"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "glutes",
+      "hamstrings"
+    ],
+    "anatomySecondary": [
+      "core",
+      "lower_back"
+    ],
+    "pose": "glute_bridge",
+    "benefits": [
+      "Strengthens glutes and posterior chain with low knee-joint shear",
+      "Supports pelvic stability and upright posture"
+    ],
+    "startingPosition": "Lie on your back with knees bent, feet flat hip-width apart about 25\u201330 cm from your hips, arms resting alongside your torso.",
+    "executionInstructions": [
+      "Gently brace your core and press evenly through your heels and mid-foot.",
+      "Lift your hips until thighs and torso form a smooth straight line\u2014avoid over-arching your lower back.",
+      "Pause for 1\u20132 seconds squeezing your glutes, then lower slowly to the mat."
+    ],
+    "breathingInstructions": "Exhale as you lift hips; inhale as you lower with control.",
+    "sets": 3,
+    "repetitions": 12,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 40,
+    "commonMistakes": [
+      "Pushing hips too high by arching the lower back",
+      "Letting knees flare wide or knock inward"
+    ],
+    "safetyPrecautions": [
+      "Bring feet slightly closer if hamstrings feel like cramping; stop if lumbar pinching occurs"
+    ],
+    "easierVariation": "Smaller hip lift range with shorter holds.",
+    "harderVariation": "Elevated-foot bridge or single-leg glute bridge.",
+    "illustrationAsset": "assets/illustrations/exercises/glute_bridges.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Knee-friendly and back-supportive when kept in neutral alignment.",
+    "goalTags": [
+      "strength",
+      "core",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.2
+  },
+  {
+    "id": "calf_raises",
+    "name": "Standing Calf Raises",
+    "category": "Lower-body strength",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Wall or Chair"
+    ],
+    "primaryMuscles": [
+      "Gastrocnemius",
+      "Soleus (calves)"
+    ],
+    "secondaryMuscles": [
+      "Ankle stabilisers",
+      "Foot intrinsics"
+    ],
+    "bodyRegions": [
+      "Ankles",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "calves"
+    ],
+    "anatomySecondary": [
+      "ankles"
+    ],
+    "pose": "calf_raise",
+    "benefits": [
+      "Strengthens calves for brisk walking, stairs, and balance recovery",
+      "Supports ankle joint resilience"
+    ],
+    "startingPosition": "Stand tall facing a wall or sturdy chair back with fingertips resting lightly for balance, feet hip-width apart.",
+    "executionInstructions": [
+      "Press smoothly through the balls of your feet to lift both heels as high as comfortable.",
+      "Pause for 1 second at the top with ankles aligned (avoid rolling onto outer ankles).",
+      "Lower heels slowly over 2\u20133 seconds back to the floor."
+    ],
+    "breathingInstructions": "Exhale as you rise onto toes; inhale as you lower slowly.",
+    "sets": 3,
+    "repetitions": 15,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Dropping heels quickly without eccentric control",
+      "Rolling ankles outward toward the little toes"
+    ],
+    "safetyPrecautions": [
+      "Keep support hand on wall or chair; stop if Achilles soreness occurs"
+    ],
+    "easierVariation": "Seated calf raises with feet on floor.",
+    "harderVariation": "Single-leg calf raises or raised-step heel drops.",
+    "illustrationAsset": "assets/illustrations/exercises/calf_raises.svg",
+    "contraindications": [
+      "Ankles"
+    ],
+    "contraindicationNotes": "Reduce range or perform seated if Achilles or plantar foot pain is present.",
+    "goalTags": [
+      "strength",
+      "balance",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.8
+  },
+  {
+    "id": "supported_step_ups",
+    "name": "Supported Step-Ups",
+    "category": "Lower-body strength",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Low step / Bottom stair",
+      "Rail or Wall"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "calves",
+      "core"
+    ],
+    "pose": "step_up",
+    "benefits": [
+      "Builds unilateral leg strength directly transferable to stair climbing",
+      "Trains single-leg balance and hip control"
+    ],
+    "startingPosition": "Stand facing a low, stable step (10\u201320 cm) beside a handrail or wall for light hand support.",
+    "executionInstructions": [
+      "Place your entire right foot flat on the step, keeping knee tracking straight over mid-foot.",
+      "Drive through your right heel and glute to step cleanly up onto the platform.",
+      "Step back down softly with the trailing foot first, maintaining control.",
+      "Complete the set on one lead leg or alternate smoothly."
+    ],
+    "breathingInstructions": "Exhale as you press up onto the step; inhale as you step down.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 45,
+    "commonMistakes": [
+      "Pushing forcefully off the back foot instead of working the top leg",
+      "Allowing the working knee to wobble inward"
+    ],
+    "safetyPrecautions": [
+      "Always use a stable platform and keep a handrail or wall within reach"
+    ],
+    "easierVariation": "Lower 8\u201310 cm step height with firm handrail support.",
+    "harderVariation": "Higher step with controlled 3-second lowering and no hand support.",
+    "illustrationAsset": "assets/illustrations/exercises/supported_step_ups.svg",
+    "contraindications": [
+      "Knees"
+    ],
+    "contraindicationNotes": "Avoid or lower step height significantly if stair climbing causes knee pain.",
+    "goalTags": [
+      "strength",
+      "functional",
+      "balance",
+      "athletic"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 4.2
+  },
+  {
+    "id": "standing_hip_abduction",
+    "name": "Standing Hip Abduction",
+    "category": "Lower-body strength",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair or Wall"
+    ],
+    "primaryMuscles": [
+      "Gluteus medius",
+      "Gluteus minimus"
+    ],
+    "secondaryMuscles": [
+      "Core stabilisers",
+      "Standing hip stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "core",
+      "quads"
+    ],
+    "pose": "hip_abduction",
+    "benefits": [
+      "Strengthens lateral hip muscles critical for knee alignment and walking stability",
+      "Improves single-leg stance steadiness"
+    ],
+    "startingPosition": "Stand tall facing or beside a chair back/wall for light support, feet together.",
+    "executionInstructions": [
+      "Keep your torso upright and toes pointing straight ahead.",
+      "Lift your right leg out to the side 25\u201335 cm without leaning your torso toward the left.",
+      "Pause 1 second at the top, then return smoothly to start.",
+      "Complete the set and switch legs."
+    ],
+    "breathingInstructions": "Exhale as you lift the leg out; inhale as you return.",
+    "sets": 2,
+    "repetitions": 12,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Tipping the upper body sideways to lift the leg higher",
+      "Rotating the toes outward toward the ceiling"
+    ],
+    "safetyPrecautions": [
+      "Keep lift range modest and controlled; stop if lateral hip pain develops"
+    ],
+    "easierVariation": "Side-lying bent-knee clamshell on a mat.",
+    "harderVariation": "Add a light resistance band loop around ankles or above knees.",
+    "illustrationAsset": "assets/illustrations/exercises/standing_hip_abduction.svg",
+    "contraindications": [
+      "Hips"
+    ],
+    "contraindicationNotes": "Keep range small if lateral hip bursitis/tendon sensitivity exists.",
+    "goalTags": [
+      "strength",
+      "balance",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.8
+  },
+  {
+    "id": "wall_push_ups",
+    "name": "Wall Push-Ups",
+    "category": "Upper-body strength",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Wall"
+    ],
+    "primaryMuscles": [
+      "Pectorals",
+      "Triceps"
+    ],
+    "secondaryMuscles": [
+      "Anterior deltoids",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Shoulders",
+      "Arms",
+      "Elbows",
+      "Wrists"
+    ],
+    "anatomyPrimary": [
+      "chest",
+      "arms"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "core"
+    ],
+    "pose": "wall_pushup",
+    "benefits": [
+      "Builds chest, arm, and shoulder pushing strength with minimal joint load",
+      "Teaches integrated core bracing during pressing"
+    ],
+    "startingPosition": "Stand arm's length from a sturdy wall, placing palms flat slightly wider than shoulder-width at chest height.",
+    "executionInstructions": [
+      "Brace your abdomen and keep your body in one straight line from head to heels.",
+      "Bend elbows at roughly a 45-degree angle from your torso to bring your chest smoothly toward the wall.",
+      "Press evenly through your palms back to the starting position without locking elbows."
+    ],
+    "breathingInstructions": "Inhale as you lower toward the wall; exhale as you press away.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 35,
+    "commonMistakes": [
+      "Flaring elbows straight out to 90 degrees",
+      "Letting hips sag toward the wall before the chest"
+    ],
+    "safetyPrecautions": [
+      "Step closer to the wall for less load if shoulders or wrists feel strained"
+    ],
+    "easierVariation": "Stand closer to the wall with shorter range of motion.",
+    "harderVariation": "Countertop or bench incline push-ups.",
+    "illustrationAsset": "assets/illustrations/exercises/wall_push_ups.svg",
+    "contraindications": [
+      "Shoulders",
+      "Wrists"
+    ],
+    "contraindicationNotes": "Stand closer to wall and narrow depth if shoulder or wrist irritation is reported.",
+    "goalTags": [
+      "strength",
+      "general_fitness",
+      "functional"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "incline_push_ups",
+    "name": "Bench / Counter Incline Push-Ups",
+    "category": "Upper-body strength",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Sturdy bench or counter"
+    ],
+    "primaryMuscles": [
+      "Pectorals",
+      "Triceps"
+    ],
+    "secondaryMuscles": [
+      "Anterior deltoids",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Shoulders",
+      "Arms",
+      "Elbows",
+      "Wrists"
+    ],
+    "anatomyPrimary": [
+      "chest",
+      "arms"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "core"
+    ],
+    "pose": "incline_pushup",
+    "benefits": [
+      "Progressive upper-body pressing strength bridging wall push-ups and floor push-ups",
+      "Challenges anterior core alignment"
+    ],
+    "startingPosition": "Place hands firmly on a sturdy kitchen counter or gym bench slightly wider than shoulders, stepping feet back into a straight plank.",
+    "executionInstructions": [
+      "Keep glutes and abdomen lightly braced.",
+      "Lower your chest smoothly toward the edge of the bench with elbows angled back ~45 degrees.",
+      "Press back smoothly until arms are nearly straight."
+    ],
+    "breathingInstructions": "Inhale on descent; exhale on press.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 55,
+    "isTimeBased": false,
+    "restSeconds": 45,
+    "commonMistakes": [
+      "Allowing lower back to arch or head to jut forward",
+      "Using an unstable chair or slippery surface"
+    ],
+    "safetyPrecautions": [
+      "Ensure bench/counter is completely stable and non-slip"
+    ],
+    "easierVariation": "Wall push-ups.",
+    "harderVariation": "Lower bench height or full floor push-ups.",
+    "illustrationAsset": "assets/illustrations/exercises/incline_push_ups.svg",
+    "contraindications": [
+      "Shoulders",
+      "Wrists"
+    ],
+    "contraindicationNotes": "Regress to shallow wall push-ups if shoulder stiffness/pain occurs.",
+    "goalTags": [
+      "strength",
+      "athletic",
+      "weight_management"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.8
+  },
+  {
+    "id": "band_bicep_curls",
+    "name": "Resistance Band Bicep Curls",
+    "category": "Upper-body strength",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Resistance band"
+    ],
+    "primaryMuscles": [
+      "Biceps",
+      "Brachialis"
+    ],
+    "secondaryMuscles": [
+      "Forearms"
+    ],
+    "bodyRegions": [
+      "Arms",
+      "Elbows",
+      "Wrists"
+    ],
+    "anatomyPrimary": [
+      "arms"
+    ],
+    "anatomySecondary": [
+      "wrists",
+      "shoulders"
+    ],
+    "pose": "overhead_press",
+    "benefits": [
+      "Builds arm-pulling strength for carrying groceries and household tasks",
+      "Joint-friendly elastic resistance curve"
+    ],
+    "startingPosition": "Stand with feet hip-width apart over the middle of a resistance band, holding ends with palms facing forward and elbows tucked near your ribs.",
+    "executionInstructions": [
+      "Keep upper arms steady by your sides and wrists neutral.",
+      "Curl hands smoothly upward toward your shoulders.",
+      "Lower under control over 2\u20133 seconds without snapping elbows straight."
+    ],
+    "breathingInstructions": "Exhale as you curl up; inhale as you lower.",
+    "sets": 3,
+    "repetitions": 12,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 35,
+    "commonMistakes": [
+      "Swinging the torso backward to heave the band up",
+      "Bending wrists sharply"
+    ],
+    "safetyPrecautions": [
+      "Check band for tears before stepping on it; keep both feet firmly over the centre"
+    ],
+    "easierVariation": "Seated single-arm curl with lighter band tension.",
+    "harderVariation": "Wider stance for increased tension and slower 3-second lowering.",
+    "illustrationAsset": "assets/illustrations/exercises/band_bicep_curls.svg",
+    "contraindications": [
+      "Elbows",
+      "Wrists"
+    ],
+    "contraindicationNotes": "Use light resistance and neutral hammer grip if elbow tendonitis exists.",
+    "goalTags": [
+      "strength",
+      "functional",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.8
+  },
+  {
+    "id": "band_overhead_press",
+    "name": "Controlled Overhead Press",
+    "category": "Upper-body strength",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Resistance band or Light dumbbells"
+    ],
+    "primaryMuscles": [
+      "Deltoids",
+      "Triceps"
+    ],
+    "secondaryMuscles": [
+      "Upper trapezius",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Shoulders",
+      "Arms",
+      "Upper back"
+    ],
+    "anatomyPrimary": [
+      "shoulders",
+      "arms"
+    ],
+    "anatomySecondary": [
+      "upper_back",
+      "core"
+    ],
+    "pose": "overhead_press",
+    "benefits": [
+      "Develops overhead reaching strength and scapular upward stability",
+      "Improves core-to-shoulder force transfer"
+    ],
+    "startingPosition": "Stand or sit upright holding light dumbbells or band handles at shoulder height, elbows slightly forward of your torso.",
+    "executionInstructions": [
+      "Brace your core so your lower back does not arch.",
+      "Press handles smoothly overhead until arms are straight without shrugging shoulders.",
+      "Lower slowly back to shoulder height."
+    ],
+    "breathingInstructions": "Exhale during the press; inhale as you lower.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 55,
+    "isTimeBased": false,
+    "restSeconds": 45,
+    "commonMistakes": [
+      "Arching the lower back excessively to get weight overhead",
+      "Pressing behind the head line"
+    ],
+    "safetyPrecautions": [
+      "Do NOT perform overhead pressing if you have shoulder stiffness, impingement, or rotator cuff pain"
+    ],
+    "easierVariation": "Seated light-band chest-level forward press (landmine-angle press).",
+    "harderVariation": "Standing single-arm alternating overhead press.",
+    "illustrationAsset": "assets/illustrations/exercises/band_overhead_press.svg",
+    "contraindications": [
+      "Shoulders",
+      "Neck"
+    ],
+    "contraindicationNotes": "CONTRAINDICATED for chronic shoulder stiffness/pain\u2014swap for chest-level press or rows.",
+    "goalTags": [
+      "strength",
+      "athletic",
+      "functional"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.4
+  },
+  {
+    "id": "tricep_chair_dips_mod",
+    "name": "Supported Seated Tricep Press",
+    "category": "Upper-body strength",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Sturdy chair with armrests or Resistance band"
+    ],
+    "primaryMuscles": [
+      "Triceps"
+    ],
+    "secondaryMuscles": [
+      "Pectorals",
+      "Shoulders"
+    ],
+    "bodyRegions": [
+      "Arms",
+      "Elbows",
+      "Wrists",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "arms"
+    ],
+    "anatomySecondary": [
+      "chest",
+      "shoulders"
+    ],
+    "pose": "seated_chair",
+    "benefits": [
+      "Strengthens arm extension muscles needed to push up from chairs safely",
+      "Keeps shoulder stress low when performed gently from seated height"
+    ],
+    "startingPosition": "Sit upright in a sturdy chair with hands gripping the armrests or seat edges beside your hips, feet planted firmly.",
+    "executionInstructions": [
+      "Roll shoulders down and back, keeping chest open.",
+      "Press gently down through palms to straighten elbows and unweight your seat slightly (1\u20133 cm).",
+      "Lower back softly onto the chair with control."
+    ],
+    "breathingInstructions": "Exhale as you press up; inhale as you sit back down.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 35,
+    "commonMistakes": [
+      "Rounding shoulders forward toward the ears",
+      "Dropping hips below seat height (avoid deep dips)"
+    ],
+    "safetyPrecautions": [
+      "Keep feet planted to share load as needed; avoid deep shoulder extension dips"
+    ],
+    "easierVariation": "Overhead/forward band tricep press-out without lifting body weight.",
+    "harderVariation": "2-second hold at the top of each chair press.",
+    "illustrationAsset": "assets/illustrations/exercises/tricep_chair_dips_mod.svg",
+    "contraindications": [
+      "Shoulders",
+      "Wrists",
+      "Elbows"
+    ],
+    "contraindicationNotes": "Keep lift minimal and stop if anterior shoulder or wrist pinching occurs.",
+    "goalTags": [
+      "strength",
+      "functional",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.8
+  },
+  {
+    "id": "band_seated_row",
+    "name": "Resistance Band Seated Row",
+    "category": "Back strengthening",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Resistance band"
+    ],
+    "primaryMuscles": [
+      "Rhomboids",
+      "Mid-trapezius",
+      "Latissimus dorsi"
+    ],
+    "secondaryMuscles": [
+      "Biceps",
+      "Rear deltoids",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Arms",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "upper_back",
+      "arms"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "core"
+    ],
+    "pose": "seated_row",
+    "benefits": [
+      "Strengthens upper-back pulling muscles to support upright posture",
+      "Balances forward chest and desk posture safely"
+    ],
+    "startingPosition": "Sit tall on the floor or chair with legs extended, looping the middle of a resistance band securely around the arches of your feet.",
+    "executionInstructions": [
+      "Hold band ends with palms facing inward and spine tall.",
+      "Pull elbows straight back close to your ribs while gently squeezing your shoulder blades together.",
+      "Pause 1 second, then return forward slowly under tension."
+    ],
+    "breathingInstructions": "Exhale as you row back; inhale as arms extend forward.",
+    "sets": 3,
+    "repetitions": 12,
+    "durationSeconds": 55,
+    "isTimeBased": false,
+    "restSeconds": 35,
+    "commonMistakes": [
+      "Shrugging shoulders up toward the ears while pulling",
+      "Leaning far backward using lower back momentum"
+    ],
+    "safetyPrecautions": [
+      "Ensure band is seated firmly under shoe soles/arches so it cannot slip toward your face"
+    ],
+    "easierVariation": "Seated on a chair with band anchored to a sturdy handle in front.",
+    "harderVariation": "2-second squeeze hold at the end of each row.",
+    "illustrationAsset": "assets/illustrations/exercises/band_seated_row.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Shoulder-friendly pulling motion; use light tension if elbows or shoulders are tender.",
+    "goalTags": [
+      "strength",
+      "functional",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "prone_y_t_raises",
+    "name": "Incline Scapular T-Raises",
+    "category": "Back strengthening",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Mid-trapezius",
+      "Rhomboids",
+      "Posterior deltoids"
+    ],
+    "secondaryMuscles": [
+      "Lower back",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "upper_back",
+      "shoulders"
+    ],
+    "anatomySecondary": [
+      "lower_back"
+    ],
+    "pose": "band_pull_apart",
+    "benefits": [
+      "Targets small scapular stabilisers essential for healthy shoulder mechanics",
+      "Improves mid-back muscular endurance"
+    ],
+    "startingPosition": "Stand with feet hip-width apart, hinge gently forward 30\u201340 degrees from the hips with a flat back and arms hanging down.",
+    "executionInstructions": [
+      "Point thumbs lightly upward.",
+      "Raise both arms out to the sides into a 'T' shape by squeezing shoulder blades together.",
+      "Pause 1 second at the top, then lower slowly."
+    ],
+    "breathingInstructions": "Exhale as arms lift; inhale as they lower.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Rounding the upper spine during the hip hinge",
+      "Lifting arms behind the torso using neck muscles"
+    ],
+    "safetyPrecautions": [
+      "Support chest on an incline bench or perform upright if lower back fatigues in the hinge"
+    ],
+    "easierVariation": "Upright standing scapular squeezes with bent elbows.",
+    "harderVariation": "Prone floor Y-T raises holding very light weights (0.5\u20131 kg).",
+    "illustrationAsset": "assets/illustrations/exercises/prone_y_t_raises.svg",
+    "contraindications": [
+      "Shoulders",
+      "Lower back"
+    ],
+    "contraindicationNotes": "Perform upright against a wall if lumbar hinge or shoulder elevation is uncomfortable.",
+    "goalTags": [
+      "strength",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.6
+  },
+  {
+    "id": "superman_alternating",
+    "name": "Alternating Back Extension",
+    "category": "Back strengthening",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Erector spinae (lower back)",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Upper back"
+    ],
+    "bodyRegions": [
+      "Lower back",
+      "Upper back",
+      "Hips"
+    ],
+    "anatomyPrimary": [
+      "lower_back",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "upper_back",
+      "hamstrings"
+    ],
+    "pose": "bird_dog",
+    "benefits": [
+      "Builds balanced posterior spinal endurance",
+      "Reinforces glute-back coordination"
+    ],
+    "startingPosition": "Lie face down on a mat with arms extended comfortably ahead (or bent by sides) and forehead resting lightly over a folded towel.",
+    "executionInstructions": [
+      "Gently brace your abdomen and squeeze your right glute.",
+      "Lift your left arm and right leg just 3\u20135 cm off the mat\u2014lengthening rather than lifting high.",
+      "Lower smoothly and alternate sides."
+    ],
+    "breathingInstructions": "Exhale softly on lift; inhale as you lower.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Craning the neck upward",
+      "Hyperextending the lower back by lifting limbs too high"
+    ],
+    "safetyPrecautions": [
+      "Keep lift very low; skip and substitute Bird Dog if lying prone compresses your lower back"
+    ],
+    "easierVariation": "Lift only one leg at a time keeping upper body relaxed on the mat.",
+    "harderVariation": "Bilateral low lift held for 3 seconds.",
+    "illustrationAsset": "assets/illustrations/exercises/superman_alternating.svg",
+    "contraindications": [
+      "Lower back",
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Keep arms bent in 'W' shape if shoulders are stiff; swap for Bird Dog if extension hurts lower back.",
+    "goalTags": [
+      "strength",
+      "core",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.7
+  },
+  {
+    "id": "wall_angels",
+    "name": "Wall Angels",
+    "category": "Back strengthening",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Wall"
+    ],
+    "primaryMuscles": [
+      "Lower trapezius",
+      "Rhomboids",
+      "Rotator cuff"
+    ],
+    "secondaryMuscles": [
+      "Upper back",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Shoulders",
+      "Neck"
+    ],
+    "anatomyPrimary": [
+      "upper_back",
+      "shoulders"
+    ],
+    "anatomySecondary": [
+      "core",
+      "neck"
+    ],
+    "pose": "overhead_press",
+    "benefits": [
+      "Trains scapular control and upright thoracic posture against clear tactile feedback",
+      "Gently opens chest while strengthening upper back"
+    ],
+    "startingPosition": "Stand with heels 15 cm from a wall, tailbone and mid-back resting gently against the wall, elbows bent in a 'W' beside ribs.",
+    "executionInstructions": [
+      "Keep lower ribs softly tucked so your lower back does not arch excessively away from the wall.",
+      "Slowly glide forearms upward along the wall as far as comfortable without shoulders shrugging.",
+      "Slide smoothly back down into the 'W' position."
+    ],
+    "breathingInstructions": "Exhale as arms glide up; inhale as they slide down.",
+    "sets": 2,
+    "repetitions": 8,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 25,
+    "commonMistakes": [
+      "Forcing wrists onto the wall by arching the lower back",
+      "Shrugging shoulders into the neck"
+    ],
+    "safetyPrecautions": [
+      "It is completely fine if wrists stay slightly off the wall\u2014stop glide below any shoulder pinch"
+    ],
+    "easierVariation": "Perform seated on a chair back or glide only to eye level.",
+    "harderVariation": "Floor angel lying supine on mat.",
+    "illustrationAsset": "assets/illustrations/exercises/wall_angels.svg",
+    "contraindications": [
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Stop upward glide below shoulder height if overhead shoulder stiffness exists.",
+    "goalTags": [
+      "mobility",
+      "strength",
+      "flexibility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.1
+  },
+  {
+    "id": "band_pull_aparts",
+    "name": "Resistance Band Pull-Aparts",
+    "category": "Back strengthening",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Resistance band"
+    ],
+    "primaryMuscles": [
+      "Posterior deltoids",
+      "Rhomboids",
+      "Mid-trapezius"
+    ],
+    "secondaryMuscles": [
+      "Upper back",
+      "Forearms"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Shoulders",
+      "Arms"
+    ],
+    "anatomyPrimary": [
+      "upper_back",
+      "shoulders"
+    ],
+    "anatomySecondary": [
+      "arms"
+    ],
+    "pose": "band_pull_apart",
+    "benefits": [
+      "Directly strengthens upper-back postural muscles at chest level",
+      "Zero overhead impingement risk while building shoulder stability"
+    ],
+    "startingPosition": "Stand tall holding a light resistance band straight out in front of your chest, hands shoulder-width apart, palms down.",
+    "executionInstructions": [
+      "Keep elbows nearly straight (micro-bent) and shoulders down.",
+      "Pull hands smoothly apart until the band lightly touches your chest.",
+      "Control the return slowly back to the front."
+    ],
+    "breathingInstructions": "Exhale as you pull band apart; inhale as you return.",
+    "sets": 3,
+    "repetitions": 12,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Bending elbows sharply instead of moving from the shoulder blades",
+      "Hyperextending the lower back"
+    ],
+    "safetyPrecautions": [
+      "Use light resistance and keep shoulders below 90 degrees"
+    ],
+    "easierVariation": "Grip wider on the band for lighter tension.",
+    "harderVariation": "Grip closer together or pause 2 seconds at full chest contact.",
+    "illustrationAsset": "assets/illustrations/exercises/band_pull_aparts.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Safe chest-level upper-back exercise even for many users avoiding overhead lifts.",
+    "goalTags": [
+      "strength",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.6
+  },
+  {
+    "id": "sit_to_stand",
+    "name": "Sit-to-Stand",
+    "category": "Functional movements",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Sturdy chair"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Core stabilisers",
+      "Calves"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "core",
+      "calves"
+    ],
+    "pose": "sit_to_stand",
+    "benefits": [
+      "Directly improves ease and confidence getting up from chairs, cars, and beds",
+      "Measures and builds functional lower-body power"
+    ],
+    "startingPosition": "Sit near the front edge of a sturdy chair with feet planted hip-width apart and slightly tucked under knees.",
+    "executionInstructions": [
+      "Lean your torso slightly forward ('nose over toes') and reach arms forward.",
+      "Drive firmly through both feet to stand tall without using hands on knees if able.",
+      "Pause tall for 1 second, then push hips backward to sit down slowly over 3 seconds."
+    ],
+    "breathingInstructions": "Exhale as you stand up; inhale as you lower to the seat.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 60,
+    "isTimeBased": false,
+    "restSeconds": 40,
+    "commonMistakes": [
+      "Using momentum to rock violently forward",
+      "Plopping back onto the chair on the descent"
+    ],
+    "safetyPrecautions": [
+      "Keep chair backed against a wall; lightly assist with hands on armrests if needed"
+    ],
+    "easierVariation": "Use hands lightly on armrests or add a firm seat cushion.",
+    "harderVariation": "Arms crossed across chest with brisk upward stand and slow 4-second descent.",
+    "illustrationAsset": "assets/illustrations/exercises/sit_to_stand.svg",
+    "contraindications": [
+      "Knees"
+    ],
+    "contraindicationNotes": "Raise seat height if rising from low chairs triggers knee pain.",
+    "goalTags": [
+      "functional",
+      "strength",
+      "balance",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.5
+  },
+  {
+    "id": "supported_split_squat",
+    "name": "Supported Split Squat",
+    "category": "Functional movements",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Chair or Wall"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Calves",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "hamstrings",
+      "calves"
+    ],
+    "pose": "hip_flexor_stretch",
+    "benefits": [
+      "Builds asymmetric single-leg strength for stairs, hills, and recovering from stumbles",
+      "Improves dynamic hip mobility under control"
+    ],
+    "startingPosition": "Stand in a comfortable split stance holding a chair back or wall beside you, back heel lifted.",
+    "executionInstructions": [
+      "Keep torso upright and weight evenly split between front foot and back toes.",
+      "Bend both knees gently straight down 8\u201315 cm (stay within comfortable depth).",
+      "Press through the front foot to rise cleanly back to start."
+    ],
+    "breathingInstructions": "Inhale as you lower; exhale as you press up.",
+    "sets": 2,
+    "repetitions": 8,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 40,
+    "commonMistakes": [
+      "Stepping on a tightrope (keep feet hip-width apart laterally for stability)",
+      "Letting front heel lift off the floor"
+    ],
+    "safetyPrecautions": [
+      "Keep depth shallow if knees are sensitive; use solid hand support"
+    ],
+    "easierVariation": "Quarter-depth split squat holding wall firmly.",
+    "harderVariation": "Deeper split squat without hand support.",
+    "illustrationAsset": "assets/illustrations/exercises/supported_split_squat.svg",
+    "contraindications": [
+      "Knees"
+    ],
+    "contraindicationNotes": "Substitute Glute Bridges or Seated Leg Extensions if lunge stance bothers knees.",
+    "goalTags": [
+      "strength",
+      "functional",
+      "balance",
+      "athletic"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 4.0
+  },
+  {
+    "id": "hip_hinge_drill",
+    "name": "Bodyweight Hip Hinge Pattern",
+    "category": "Functional movements",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Lower back",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back"
+    ],
+    "anatomyPrimary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "lower_back",
+      "core"
+    ],
+    "pose": "chair_squat",
+    "benefits": [
+      "Teaches safe bending mechanics for lifting objects from low shelves or floors",
+      "Builds posterior-chain coordination while protecting the lower spine"
+    ],
+    "startingPosition": "Stand tall with feet hip-width apart, knees unlocked, and hands resting across hips/thighs.",
+    "executionInstructions": [
+      "Keep your spine long and chest proud.",
+      "Push your hips straight backward as if closing a car door behind you, letting your torso incline forward ~35\u201345 degrees.",
+      "Feel a mild tension in your hamstrings, then drive hips forward smoothly to stand tall."
+    ],
+    "breathingInstructions": "Inhale as hips hinge back; exhale as you return upright.",
+    "sets": 3,
+    "repetitions": 10,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Rounding the lower back instead of hinging at the hip crease",
+      "Squatting knees far forward instead of pushing hips back"
+    ],
+    "safetyPrecautions": [
+      "Stop hinge depth as soon as back starts wanting to round"
+    ],
+    "easierVariation": "Stand 15 cm in front of a wall and hinge back until glutes lightly tap the wall.",
+    "harderVariation": "Hold light dumbbells or resistance band underfoot (Romanian deadlift).",
+    "illustrationAsset": "assets/illustrations/exercises/hip_hinge_drill.svg",
+    "contraindications": [
+      "Lower back"
+    ],
+    "contraindicationNotes": "Keep depth shallow and spine braced if lower back stiffness exists.",
+    "goalTags": [
+      "functional",
+      "strength",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.9
+  },
+  {
+    "id": "farmer_carry_walk",
+    "name": "Loaded Upright Carry Walk",
+    "category": "Functional movements",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Light dumbbells or Water bottles"
+    ],
+    "primaryMuscles": [
+      "Core stabilisers",
+      "Forearms",
+      "Upper back"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Calves",
+      "Shoulders"
+    ],
+    "bodyRegions": [
+      "Arms",
+      "Wrists",
+      "Shoulders",
+      "Hips"
+    ],
+    "anatomyPrimary": [
+      "core",
+      "arms",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "glutes",
+      "calves"
+    ],
+    "pose": "gentle_walk",
+    "benefits": [
+      "Builds real-world grip, postural core, and gait stability",
+      "Trains anti-lateral-flexion core control"
+    ],
+    "startingPosition": "Stand tall holding equal comfortable weights (dumbbells or filled 1L water bottles) at your sides, shoulders gently back.",
+    "executionInstructions": [
+      "Walk steadily along a clear path for the timed interval.",
+      "Keep your ribcage stacked over your pelvis without swaying side-to-side.",
+      "Set weights down gently by bending knees and hips."
+    ],
+    "breathingInstructions": "Smooth, rhythmic breathing while maintaining gentle core brace.",
+    "sets": 3,
+    "repetitions": null,
+    "durationSeconds": 40,
+    "isTimeBased": true,
+    "restSeconds": 35,
+    "commonMistakes": [
+      "Hunching shoulders upward",
+      "Walking too fast or swinging weights"
+    ],
+    "safetyPrecautions": [
+      "Clear walking path of clutter and rugs; choose manageable weights"
+    ],
+    "easierVariation": "Lighter weights or shorter 20-second carry.",
+    "harderVariation": "Single-arm suitcase carry to challenge lateral core stability.",
+    "illustrationAsset": "assets/illustrations/exercises/farmer_carry_walk.svg",
+    "contraindications": [
+      "Wrists",
+      "Lower back"
+    ],
+    "contraindicationNotes": "Reduce load or omit weights if wrist or lumbar discomfort occurs.",
+    "goalTags": [
+      "functional",
+      "strength",
+      "core",
+      "balance"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 3.8
+  },
+  {
+    "id": "diagonal_woodchop",
+    "name": "Controlled Diagonal Reach & Rotate",
+    "category": "Functional movements",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "None or Resistance band"
+    ],
+    "primaryMuscles": [
+      "Obliques",
+      "Hips",
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Upper back"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "core",
+      "hips"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "quads"
+    ],
+    "pose": "trunk_twist",
+    "benefits": [
+      "Trains diagonal multi-planar reaching used in daily chores and sports",
+      "Coordinates hip pivot with core rotation"
+    ],
+    "startingPosition": "Stand with feet wider than hip-width, clasping hands together (or holding a light ball/band) near your left outer thigh.",
+    "executionInstructions": [
+      "Bend knees slightly as hands start near the left hip.",
+      "Stand smoothly and pivot your left heel lightly as you sweep hands diagonally up across your chest toward your right shoulder.",
+      "Control the return back to the left hip; complete reps then switch sides."
+    ],
+    "breathingInstructions": "Exhale on the upward diagonal sweep; inhale on return.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Twisting knees without allowing the back heel to pivot",
+      "Swinging wildly with the lower back"
+    ],
+    "safetyPrecautions": [
+      "Keep reach at chest/shoulder height if overhead shoulder movement is restricted"
+    ],
+    "easierVariation": "Smaller seated diagonal reach across torso.",
+    "harderVariation": "Add light resistance band anchored low.",
+    "illustrationAsset": "assets/illustrations/exercises/diagonal_woodchop.svg",
+    "contraindications": [
+      "Lower back",
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Keep diagonal arc compact and controlled if lumbar or shoulder sensitivity exists.",
+    "goalTags": [
+      "functional",
+      "core",
+      "athletic",
+      "mobility"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.4
+  },
+  {
+    "id": "gentle_walking",
+    "name": "Gentle Walking",
+    "category": "Cardiovascular exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Supportive shoes"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "calves"
+    ],
+    "anatomySecondary": [
+      "glutes",
+      "hamstrings"
+    ],
+    "pose": "gentle_walk",
+    "benefits": [
+      "Builds foundational cardiovascular endurance at very low joint impact",
+      "Supports daily energy expenditure, circulation, and active recovery"
+    ],
+    "startingPosition": "Stand tall outdoors, on a treadmill, or along a clear indoor walkway wearing supportive shoes.",
+    "executionInstructions": [
+      "Walk at a comfortable conversational pace where you can speak in full sentences easily.",
+      "Let arms swing naturally from the shoulders and roll smoothly heel-to-toe.",
+      "Maintain steady posture looking ahead rather than down."
+    ],
+    "breathingInstructions": "Easy, steady breathing throughout.",
+    "sets": 1,
+    "repetitions": null,
+    "durationSeconds": 600,
+    "isTimeBased": true,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Overstriding too far ahead of your centre of mass",
+      "Looking down at a phone while walking"
+    ],
+    "safetyPrecautions": [
+      "Choose level, well-lit, non-slip paths; carry water on longer walks"
+    ],
+    "easierVariation": "Two shorter 5-minute walks separated by a brief rest.",
+    "harderVariation": "Progress smoothly into Brisk Walking.",
+    "illustrationAsset": "assets/illustrations/exercises/gentle_walking.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Adaptable to virtually all fitness levels; pause if joint pain develops.",
+    "goalTags": [
+      "cardiovascular",
+      "weight_management",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "brisk_walking",
+    "name": "Brisk Walking",
+    "category": "Cardiovascular exercises",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Supportive shoes"
+    ],
+    "primaryMuscles": [
+      "Glutes",
+      "Quadriceps",
+      "Calves",
+      "Heart & Lungs"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Core stabilisers",
+      "Shoulders"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "glutes",
+      "calves"
+    ],
+    "anatomySecondary": [
+      "hamstrings",
+      "core"
+    ],
+    "pose": "brisk_walk",
+    "benefits": [
+      "Meaningfully improves aerobic capacity and cardiovascular stamina",
+      "Supports healthy weight management and lower-body endurance"
+    ],
+    "startingPosition": "Stand tall with elbows bent lightly around 80\u201390 degrees ready for purposeful arm swing.",
+    "executionInstructions": [
+      "Walk at a purposeful brisk pace (~4.8\u20136.0 km/h) where breathing deepens yet short phrases remain comfortable.",
+      "Focus on quicker, shorter strides rather than over-reaching.",
+      "Push off cleanly through the back toe and swing arms briskly."
+    ],
+    "breathingInstructions": "Deep rhythmic breathing; avoid shallow chest gasping.",
+    "sets": 1,
+    "repetitions": null,
+    "durationSeconds": 600,
+    "isTimeBased": true,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Taking overly long strides that brake forward momentum and jar the knees",
+      "Holding tension in clenched fists"
+    ],
+    "safetyPrecautions": [
+      "Warm up with 3\u20135 minutes of gentle walking first; slow down if chest discomfort or dizziness occurs"
+    ],
+    "easierVariation": "Alternate 2 minutes brisk with 2 minutes gentle walking.",
+    "harderVariation": "Include gentle inclines or extend duration toward 25\u201330 minutes.",
+    "illustrationAsset": "assets/illustrations/exercises/brisk_walking.svg",
+    "contraindications": [
+      "Ankles"
+    ],
+    "contraindicationNotes": "Reduce pace if knees, hips, or ankles flare up.",
+    "goalTags": [
+      "cardiovascular",
+      "weight_management",
+      "general_fitness",
+      "athletic"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 4.3
+  },
+  {
+    "id": "stationary_cycling",
+    "name": "Stationary Cycling",
+    "category": "Cardiovascular exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Stationary bike"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Glutes",
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "calves"
+    ],
+    "anatomySecondary": [
+      "glutes",
+      "hamstrings"
+    ],
+    "pose": "stationary_bike",
+    "benefits": [
+      "Delivers strong aerobic conditioning with zero ground-impact shock",
+      "Allows precise resistance and cadence control"
+    ],
+    "startingPosition": "Adjust saddle height so your knee retains a slight 20\u201330 degree bend at the bottom of the pedal stroke.",
+    "executionInstructions": [
+      "Set a light-to-moderate resistance where pedaling feels smooth (60\u201380 RPM).",
+      "Maintain relaxed shoulders and light grip on the handlebars.",
+      "Pedal smoothly in full circles throughout the session."
+    ],
+    "breathingInstructions": "Steady, rhythmic breathing matched to your cadence.",
+    "sets": 1,
+    "repetitions": null,
+    "durationSeconds": 600,
+    "isTimeBased": true,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Setting the saddle too low, creating excessive knee compression",
+      "Hunching heavily over the handlebars"
+    ],
+    "safetyPrecautions": [
+      "Verify seat height and secure foot straps before starting"
+    ],
+    "easierVariation": "Lower resistance and slower comfortable cadence (50\u201360 RPM).",
+    "harderVariation": "Structured 1-minute higher-resistance intervals.",
+    "illustrationAsset": "assets/illustrations/exercises/stationary_cycling.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Ensure proper high enough seat height if knees are sensitive.",
+    "goalTags": [
+      "cardiovascular",
+      "weight_management",
+      "general_fitness",
+      "athletic"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 4.8
+  },
+  {
+    "id": "step_touch_cardio",
+    "name": "Low-Impact Step-Touch Cardio",
+    "category": "Cardiovascular exercises",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Quadriceps",
+      "Hip abductors",
+      "Calves"
+    ],
+    "secondaryMuscles": [
+      "Core stabilisers",
+      "Shoulders"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "hips",
+      "calves"
+    ],
+    "anatomySecondary": [
+      "core",
+      "arms"
+    ],
+    "pose": "marching",
+    "benefits": [
+      "Provides steady indoor aerobic movement in a small living-room footprint",
+      "Improves lateral footwork coordination"
+    ],
+    "startingPosition": "Stand in a clear 1.5m \u00d7 1.5m space with knees soft.",
+    "executionInstructions": [
+      "Step your right foot out to the side, then bring your left foot smoothly to tap beside it.",
+      "Step left foot out to the left and bring right foot to tap beside it.",
+      "Add comfortable chest-height arm reaches or light bicep curls for rhythmic flow."
+    ],
+    "breathingInstructions": "Continuous, comfortable breathing.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 120,
+    "isTimeBased": true,
+    "restSeconds": 30,
+    "commonMistakes": [
+      "Crossing feet awkwardly",
+      "Tensing shoulders upward"
+    ],
+    "safetyPrecautions": [
+      "Keep steps small and grounded; avoid jumping if joints are sensitive"
+    ],
+    "easierVariation": "Slower step-touch keeping hands on hips.",
+    "harderVariation": "Double step-touch with slightly deeper athletic knee bend.",
+    "illustrationAsset": "assets/illustrations/exercises/step_touch_cardio.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Low-impact indoor cardio alternative when outdoor walking is unavailable.",
+    "goalTags": [
+      "cardiovascular",
+      "weight_management",
+      "balance",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 3.6
+  },
+  {
+    "id": "interval_brisk_walk",
+    "name": "Pace-Alternating Interval Walk",
+    "category": "Cardiovascular exercises",
+    "difficulty": "advanced",
+    "requiredEquipment": [
+      "Supportive shoes"
+    ],
+    "primaryMuscles": [
+      "Glutes",
+      "Quadriceps",
+      "Calves",
+      "Cardiorespiratory"
+    ],
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "quads",
+      "glutes",
+      "calves"
+    ],
+    "anatomySecondary": [
+      "hamstrings",
+      "core"
+    ],
+    "pose": "brisk_walk",
+    "benefits": [
+      "Boosts aerobic conditioning more effectively than steady low-pace walking",
+      "Keeps intervals structured and engaging"
+    ],
+    "startingPosition": "Stand tall on a clear track, walkway, or treadmill after warming up.",
+    "executionInstructions": [
+      "Alternate 60 seconds of energetic brisk walking with 60 seconds of comfortable recovery walking.",
+      "During brisk intervals, drive elbows smoothly backward and keep cadence crisp.",
+      "Never break into a hard sprint unless cleared and comfortable with impact."
+    ],
+    "breathingInstructions": "Deep rhythmic breaths during brisk segments; recover calmly on easy minutes.",
+    "sets": 3,
+    "repetitions": null,
+    "durationSeconds": 180,
+    "isTimeBased": true,
+    "restSeconds": 45,
+    "commonMistakes": [
+      "Starting the first interval too fast and fatiguing early",
+      "Slouching during recovery minutes"
+    ],
+    "safetyPrecautions": [
+      "Scale back brisk speed if breathlessness prevents short spoken phrases"
+    ],
+    "easierVariation": "30 seconds brisk / 90 seconds gentle walk.",
+    "harderVariation": "2 minutes brisk / 1 minute easy or add mild hill grade.",
+    "illustrationAsset": "assets/illustrations/exercises/interval_brisk_walk.svg",
+    "contraindications": [
+      "Ankles",
+      "Knees"
+    ],
+    "contraindicationNotes": "Swap for Stationary Cycling if higher-cadence walking stresses knees/ankles.",
+    "goalTags": [
+      "cardiovascular",
+      "athletic",
+      "weight_management"
+    ],
+    "locations": [
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 5.0
+  },
+  {
+    "id": "heel_to_toe_walking",
+    "name": "Heel-to-Toe Tandem Walking",
+    "category": "Balance and coordination",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Wall or Counter nearby"
+    ],
+    "primaryMuscles": [
+      "Ankle stabilisers",
+      "Hip abductors",
+      "Core stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Quadriceps"
+    ],
+    "bodyRegions": [
+      "Ankles",
+      "Hips",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "ankles",
+      "hips",
+      "core"
+    ],
+    "anatomySecondary": [
+      "calves",
+      "quads"
+    ],
+    "pose": "tandem_walk",
+    "benefits": [
+      "Sharpens narrow-base gait balance and proprioception",
+      "Reduces lateral sway when walking in tight spaces"
+    ],
+    "startingPosition": "Stand tall alongside a hallway wall or kitchen counter within easy hand reach.",
+    "executionInstructions": [
+      "Fix your gaze smoothly on a stationary spot ahead at eye level.",
+      "Step one foot directly in front of the other so the front heel lightly touches or aligns near the back toes.",
+      "Walk 8\u201310 slow, deliberate steps forward, turn carefully, and walk back."
+    ],
+    "breathingInstructions": "Slow, calm breathing to keep the nervous system relaxed.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 25,
+    "commonMistakes": [
+      "Staring straight down at your feet (which shifts balance forward)",
+      "Rushing steps instead of pausing briefly each step"
+    ],
+    "safetyPrecautions": [
+      "Always practise within fingertip reach of a sturdy wall or counter"
+    ],
+    "easierVariation": "Semi-tandem stance (feet offset slightly wider) holding near a wall.",
+    "harderVariation": "Perform with arms crossed over chest or slow gentle head turns.",
+    "illustrationAsset": "assets/illustrations/exercises/heel_to_toe_walking.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Ensure wall/counter support is immediately reachable if dizziness or balance limitation exists.",
+    "goalTags": [
+      "balance",
+      "functional",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.2
+  },
+  {
+    "id": "supported_single_leg_balance",
+    "name": "Supported Single-Leg Balance",
+    "category": "Balance and coordination",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair or Wall"
+    ],
+    "primaryMuscles": [
+      "Gluteus medius",
+      "Ankle stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Core stabilisers",
+      "Quadriceps",
+      "Calves"
+    ],
+    "bodyRegions": [
+      "Ankles",
+      "Hips",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "ankles",
+      "hips"
+    ],
+    "anatomySecondary": [
+      "core",
+      "calves"
+    ],
+    "pose": "single_leg_balance",
+    "benefits": [
+      "Trains static single-leg steadiness needed for dressing, stepping, and stairs",
+      "Builds rapid ankle and hip micro-correction strength"
+    ],
+    "startingPosition": "Stand tall facing a sturdy chair back or counter with light fingertip contact.",
+    "executionInstructions": [
+      "Engage your core lightly and shift weight steadily onto your left foot.",
+      "Lift your right foot a few centimetres off the floor.",
+      "Hold steady with level hips\u2014try lightening fingertips if stable\u2014then switch sides."
+    ],
+    "breathingInstructions": "Calm, steady breaths; avoid breath-holding.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 25,
+    "isTimeBased": true,
+    "restSeconds": 20,
+    "commonMistakes": [
+      "Letting the standing hip pop out to the side",
+      "Locking the standing knee rigidly"
+    ],
+    "safetyPrecautions": [
+      "Keep chair or counter directly in front of both hands for instant support"
+    ],
+    "easierVariation": "Keep toes of the lifted foot lightly touching the floor like a kickstand.",
+    "harderVariation": "Hover hands 2 cm above the chair back for 30 seconds.",
+    "illustrationAsset": "assets/illustrations/exercises/supported_single_leg_balance.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Use kickstand toe contact if ankle or knee instability is present.",
+    "goalTags": [
+      "balance",
+      "functional",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 2.0
+  },
+  {
+    "id": "weight_shifts_lateral",
+    "name": "Controlled Lateral Weight Shifts",
+    "category": "Balance and coordination",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair or Counter (optional)"
+    ],
+    "primaryMuscles": [
+      "Hip abductors",
+      "Ankle stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Quadriceps",
+      "Core stabilisers"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Ankles",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "ankles"
+    ],
+    "anatomySecondary": [
+      "quads",
+      "core"
+    ],
+    "pose": "tandem_walk",
+    "benefits": [
+      "Rebuilds confidence shifting body weight smoothly across both legs",
+      "Gentle foundation prior to single-leg balance work"
+    ],
+    "startingPosition": "Stand with feet slightly wider than hip-width behind a sturdy chair.",
+    "executionInstructions": [
+      "Shift ~80% of your weight smoothly onto your right leg until your left heel feels light.",
+      "Hold 2 seconds with upright posture.",
+      "Glide smoothly across to load your left leg for 2 seconds."
+    ],
+    "breathingInstructions": "Easy, steady breathing.",
+    "sets": 2,
+    "repetitions": 12,
+    "durationSeconds": 45,
+    "isTimeBased": false,
+    "restSeconds": 15,
+    "commonMistakes": [
+      "Leaning the shoulders far sideways instead of shifting the pelvis",
+      "Moving too fast"
+    ],
+    "safetyPrecautions": [
+      "Keep chair back within reach throughout"
+    ],
+    "easierVariation": "Smaller weight shift keeping both soles flat.",
+    "harderVariation": "Lift the unweighted foot briefly off the ground for 2 seconds.",
+    "illustrationAsset": "assets/illustrations/exercises/weight_shifts_lateral.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Very safe entry-level balance drill.",
+    "goalTags": [
+      "balance",
+      "mobility",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.0
+  },
+  {
+    "id": "clock_reach_balance",
+    "name": "Single-Leg Clock Tap Balance",
+    "category": "Balance and coordination",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "Chair (optional)"
+    ],
+    "primaryMuscles": [
+      "Gluteus medius",
+      "Quadriceps",
+      "Ankle stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Core stabilisers",
+      "Calves"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Knees",
+      "Ankles"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "quads",
+      "ankles"
+    ],
+    "anatomySecondary": [
+      "core",
+      "calves"
+    ],
+    "pose": "single_leg_balance",
+    "benefits": [
+      "Challenges dynamic multi-directional balance and standing-leg control",
+      "Improves ankle-knee-hip alignment under gentle movement"
+    ],
+    "startingPosition": "Stand tall on your left leg with a micro-bent knee, holding a chair lightly if needed.",
+    "executionInstructions": [
+      "Keep most of your weight firmly on your standing left leg.",
+      "Lightly tap your right toes forward (12 o'clock), return to centre, tap out to the side (3 o'clock), return, then tap lightly behind (6 o'clock).",
+      "Complete rounds without dropping your weight onto the tapping foot, then switch legs."
+    ],
+    "breathingInstructions": "Breathe steadily throughout each clock sequence.",
+    "sets": 2,
+    "repetitions": 6,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 25,
+    "commonMistakes": [
+      "Placing full body weight onto the tapping toe",
+      "Letting the standing knee collapse inward"
+    ],
+    "safetyPrecautions": [
+      "Keep reach distance short and controlled; maintain light chair support as needed"
+    ],
+    "easierVariation": "Tap closer to the standing foot with firm chair support.",
+    "harderVariation": "Hover foot without tapping floor at 12, 3, and 6 o'clock.",
+    "illustrationAsset": "assets/illustrations/exercises/clock_reach_balance.svg",
+    "contraindications": [
+      "Knees"
+    ],
+    "contraindicationNotes": "Keep standing knee bend minimal if patellofemoral pain occurs.",
+    "goalTags": [
+      "balance",
+      "functional",
+      "athletic"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 2.7
+  },
+  {
+    "id": "standing_march_pause",
+    "name": "Single-Leg Pause March",
+    "category": "Balance and coordination",
+    "difficulty": "moderate",
+    "requiredEquipment": [
+      "None"
+    ],
+    "primaryMuscles": [
+      "Hip flexors",
+      "Glutes",
+      "Core stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Ankle stabilisers",
+      "Quadriceps"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Ankles",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "hips",
+      "core"
+    ],
+    "anatomySecondary": [
+      "ankles",
+      "quads"
+    ],
+    "pose": "marching",
+    "benefits": [
+      "Links rhythmic coordination with 2-second balance stabilisation",
+      "Builds agility and postural readiness"
+    ],
+    "startingPosition": "Stand tall with feet hip-width apart near a clear wall.",
+    "executionInstructions": [
+      "Lift your right knee and swing your left arm forward cleanly.",
+      "Freeze cleanly in balance for a full 2 seconds without wobbling.",
+      "Step down softly and repeat on the opposite side."
+    ],
+    "breathingInstructions": "Exhale softly on lift and pause.",
+    "sets": 2,
+    "repetitions": 10,
+    "durationSeconds": 50,
+    "isTimeBased": false,
+    "restSeconds": 25,
+    "commonMistakes": [
+      "Rushing past the 2-second balance pause",
+      "Leaning torso backward"
+    ],
+    "safetyPrecautions": [
+      "Stand beside a wall for easy touch-balance if needed"
+    ],
+    "easierVariation": "Shorter 1-second pause with lower knee height.",
+    "harderVariation": "3-second pause with arms held overhead.",
+    "illustrationAsset": "assets/illustrations/exercises/standing_march_pause.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Adjust knee height for hip comfort.",
+    "goalTags": [
+      "balance",
+      "athletic",
+      "functional",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 3.0
+  },
+  {
+    "id": "diaphragmatic_breathing",
+    "name": "Diaphragmatic Box Breathing",
+    "category": "Cool-down and recovery",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair or Mat"
+    ],
+    "primaryMuscles": [
+      "Diaphragm",
+      "Deep core stabilisers"
+    ],
+    "secondaryMuscles": [
+      "Ribcage intercostals",
+      "Pelvic floor"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Neck"
+    ],
+    "anatomyPrimary": [
+      "core"
+    ],
+    "anatomySecondary": [
+      "upper_back",
+      "neck"
+    ],
+    "pose": "seated_chair",
+    "benefits": [
+      "Encourages heart-rate recovery and nervous system down-regulation after training",
+      "Releases neck and upper-chest breathing tension"
+    ],
+    "startingPosition": "Sit comfortably upright or lie on your back with one hand resting lightly on your belly and one on your chest.",
+    "executionInstructions": [
+      "Inhale quietly through your nose for 4 seconds, feeling your lower ribs and belly gently expand.",
+      "Pause softly for 2 seconds without clamping the throat.",
+      "Exhale slowly and smoothly for 6 seconds, letting shoulders drop away from ears."
+    ],
+    "breathingInstructions": "4s nasal inhale -> 2s gentle pause -> 6s slow exhale.",
+    "sets": 1,
+    "repetitions": null,
+    "durationSeconds": 90,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Shrugging shoulders up during inhalation",
+      "Forcing rapid gasps that cause lightheadedness"
+    ],
+    "safetyPrecautions": [
+      "Return to natural breathing if any lightheadedness arises"
+    ],
+    "easierVariation": "Natural 3-second inhale and 4-second exhale.",
+    "harderVariation": "Extend session to 3 minutes post-workout.",
+    "illustrationAsset": "assets/illustrations/exercises/diaphragmatic_breathing.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Universally accessible recovery practice.",
+    "goalTags": [
+      "general_fitness",
+      "flexibility",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 1.3
+  },
+  {
+    "id": "childs_pose_supported",
+    "name": "Supported Child's Pose Release",
+    "category": "Cool-down and recovery",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Lower back",
+      "Latissimus dorsi"
+    ],
+    "secondaryMuscles": [
+      "Hips",
+      "Shoulders"
+    ],
+    "bodyRegions": [
+      "Lower back",
+      "Upper back",
+      "Hips",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "lower_back",
+      "upper_back"
+    ],
+    "anatomySecondary": [
+      "hips",
+      "shoulders"
+    ],
+    "pose": "childs_pose",
+    "benefits": [
+      "Gently decompresses the lower back after upright loading",
+      "Encourages calm deep-back breathing"
+    ],
+    "startingPosition": "Kneel on a mat with big toes together and knees comfortably wide, or place a pillow behind knees/under chest.",
+    "executionInstructions": [
+      "Sit hips gently back toward your heels within a comfortable knee bend.",
+      "Walk hands comfortably forward and rest forehead softly on the mat or stacked forearms.",
+      "Relax shoulders and breathe deeply into your back ribs."
+    ],
+    "breathingInstructions": "Slow, expansive breaths into the lower and middle back.",
+    "sets": 1,
+    "repetitions": null,
+    "durationSeconds": 45,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Forcing hips down onto heels when knees feel tight",
+      "Straining shoulders overhead"
+    ],
+    "safetyPrecautions": [
+      "Skip deep kneeling if knee flexion is uncomfortable; use seated forward unwind instead"
+    ],
+    "easierVariation": "Rest arms bent under forehead or place a cushion between calves and thighs.",
+    "harderVariation": "Walk hands slightly to the left, then right, for gentle lateral rib release.",
+    "illustrationAsset": "assets/illustrations/exercises/childs_pose_supported.svg",
+    "contraindications": [
+      "Knees",
+      "Shoulders"
+    ],
+    "contraindicationNotes": "Swap for Seated Unwind if deep knee flexion or overhead arms are uncomfortable.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 1.4
+  },
+  {
+    "id": "supine_knee_to_chest",
+    "name": "Single Knee-to-Chest Release",
+    "category": "Cool-down and recovery",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Glutes",
+      "Lower back extensors"
+    ],
+    "secondaryMuscles": [
+      "Hips",
+      "Hamstrings"
+    ],
+    "bodyRegions": [
+      "Hips",
+      "Lower back",
+      "Knees"
+    ],
+    "anatomyPrimary": [
+      "glutes",
+      "lower_back"
+    ],
+    "anatomySecondary": [
+      "hips",
+      "hamstrings"
+    ],
+    "pose": "supine_knee_chest",
+    "benefits": [
+      "Gently releases glute and lumbar tension after lower-body exercise",
+      "Supported completely by the floor"
+    ],
+    "startingPosition": "Lie flat on your back on a mat with legs bent or one leg gently extended.",
+    "executionInstructions": [
+      "Draw your right knee gently toward your chest, clasping hands behind the thigh (or over the shin if knees are comfortable).",
+      "Keep head, shoulders, and tailbone resting heavily on the mat.",
+      "Hold calmly, then switch legs."
+    ],
+    "breathingInstructions": "Calm deep breaths; soften hips on every exhale.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 25,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Lifting head and shoulders off the floor",
+      "Yanking aggressively on the knee cap"
+    ],
+    "safetyPrecautions": [
+      "Hold behind the thigh rather than over the shin if knee joint is sensitive"
+    ],
+    "easierVariation": "Keep the non-stretching leg bent with foot flat on the mat.",
+    "harderVariation": "Extend opposite leg straight along the mat for simultaneous hip-flexor lengthening.",
+    "illustrationAsset": "assets/illustrations/exercises/supine_knee_to_chest.svg",
+    "contraindications": [
+      "Knees"
+    ],
+    "contraindicationNotes": "Hold behind thigh and keep pull mild if knee flexion is limited.",
+    "goalTags": [
+      "flexibility",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 1.5
+  },
+  {
+    "id": "supine_gentle_twist",
+    "name": "Gentle Supine Lumbar Twist",
+    "category": "Cool-down and recovery",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Exercise mat"
+    ],
+    "primaryMuscles": [
+      "Obliques",
+      "Glutes",
+      "Lower back"
+    ],
+    "secondaryMuscles": [
+      "Pectorals",
+      "Hips"
+    ],
+    "bodyRegions": [
+      "Lower back",
+      "Hips",
+      "Upper back"
+    ],
+    "anatomyPrimary": [
+      "lower_back",
+      "glutes"
+    ],
+    "anatomySecondary": [
+      "core",
+      "chest"
+    ],
+    "pose": "supine_twist",
+    "benefits": [
+      "Gently unwinds hip and trunk stiffness at the end of a session",
+      "Encourages calm relaxation"
+    ],
+    "startingPosition": "Lie on your back with knees bent, feet flat together, and arms relaxed out at shoulder level or lower.",
+    "executionInstructions": [
+      "Slowly let both knees drift partway to the right (use a pillow under knees if they do not comfortably reach the floor).",
+      "Keep both shoulders relaxed against the mat.",
+      "Breathe calmly, bring knees back to centre one at a time, and switch sides."
+    ],
+    "breathingInstructions": "Slow, unhurried breaths.",
+    "sets": 2,
+    "repetitions": null,
+    "durationSeconds": 25,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Forcing knees all the way down while the opposite shoulder lifts off the mat"
+    ],
+    "safetyPrecautions": [
+      "Keep rotation gentle; avoid if rotational lower-back pain is present"
+    ],
+    "easierVariation": "Place a folded cushion under knees to limit twist depth.",
+    "harderVariation": "Single-knee cross-body supine twist.",
+    "illustrationAsset": "assets/illustrations/exercises/supine_gentle_twist.svg",
+    "contraindications": [
+      "Lower back"
+    ],
+    "contraindicationNotes": "Skip or use very shallow pillow-supported angle if spinal rotation causes discomfort.",
+    "goalTags": [
+      "flexibility",
+      "mobility",
+      "general_fitness"
+    ],
+    "locations": [
+      "Home",
+      "Gym"
+    ],
+    "metValue": 1.4
+  },
+  {
+    "id": "seated_forward_unwind",
+    "name": "Seated Post-Session Unwind",
+    "category": "Cool-down and recovery",
+    "difficulty": "beginner",
+    "requiredEquipment": [
+      "Chair"
+    ],
+    "primaryMuscles": [
+      "Upper back",
+      "Lower back",
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Neck",
+      "Hips"
+    ],
+    "bodyRegions": [
+      "Upper back",
+      "Lower back",
+      "Neck",
+      "Shoulders"
+    ],
+    "anatomyPrimary": [
+      "upper_back",
+      "lower_back"
+    ],
+    "anatomySecondary": [
+      "shoulders",
+      "neck"
+    ],
+    "pose": "seated_chair",
+    "benefits": [
+      "Accessible cool-down stretch requiring no floor transitions",
+      "Allows gentle spinal decompression and recovery breathing"
+    ],
+    "startingPosition": "Sit securely near the front half of a sturdy chair with feet planted wide for stability.",
+    "executionInstructions": [
+      "Place forearms lightly on your thighs and let your upper back soften into a gentle forward lean.",
+      "Let your neck relax smoothly without hanging heavy if dizzy.",
+      "Slowly roll back up to tall seated posture and finish with two slow shoulder rolls."
+    ],
+    "breathingInstructions": "Deep inhale into the back ribs; long sighing exhale.",
+    "sets": 1,
+    "repetitions": null,
+    "durationSeconds": 45,
+    "isTimeBased": true,
+    "restSeconds": 10,
+    "commonMistakes": [
+      "Standing up too quickly afterward",
+      "Dropping torso unsupported if seated balance is uncertain"
+    ],
+    "safetyPrecautions": [
+      "Keep forearms firmly on thighs for support; rise slowly"
+    ],
+    "easierVariation": "Keep torso upright at 45 degrees resting elbows on thighs.",
+    "harderVariation": "Reach hands gently toward shins while breathing calmly.",
+    "illustrationAsset": "assets/illustrations/exercises/seated_forward_unwind.svg",
+    "contraindications": [],
+    "contraindicationNotes": "Safe chair-based alternative to floor stretches.",
+    "goalTags": [
+      "flexibility",
+      "general_fitness",
+      "rehab_guided"
+    ],
+    "locations": [
+      "Home",
+      "Gym",
+      "Outdoors"
+    ],
+    "metValue": 1.4
+  }
+]

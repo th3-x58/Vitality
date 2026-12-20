@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#F8FAFD" />
+<stop offset="100%" stop-color="#ECF2FA" />
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="320" height="320" rx="28" fill="url(#bgGrad)" />
+<ellipse cx="160" cy="272" rx="112" ry="12" fill="#DCE6F2" opacity="0.75" />
+<line x1="36" y1="268" x2="284" y2="268" stroke="#C5D3E2" stroke-width="2" stroke-linecap="round" />
+<rect x="44" y="256" width="232" height="12" rx="6" fill="#D9E3EE" stroke="#9CB0C4" stroke-width="1.5" />
+<path d="M 96.0 256.0 Q 132.0 258.9 168.0 257.0 A 13.0 13.0 0 0 1 168.0 231.0 Q 132.0 229.1 96.0 232.0 A 12.0 12.0 0 0 1 96.0 256.0 Z" fill="#DCE5F0" stroke="#B2C2D4" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.45" />
+<circle cx="68.0" cy="238.0" r="14.0" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.8" />
+<path d="M 97.8 253.6 Q 137.9 229.4 175.2 200.8 A 13.0 13.0 0 0 1 160.8 179.2 Q 120.1 202.6 82.2 230.4 A 14.0 14.0 0 0 1 97.8 253.6 Z" fill="#38BDF8" stroke="#38BDF8" stroke-width="1.6" />
+<ellipse cx="144.0" cy="208.0" rx="14.0" ry="7.0" transform="rotate(-34.0 144.0 208.0)" fill="#38BDF8" stroke="#38BDF8" stroke-width="1.3" opacity="0.94" />
+<ellipse cx="164.0" cy="194.0" rx="14.0" ry="11.0" transform="rotate(-20.0 164.0 194.0)" fill="#E03C31" stroke="#A8241B" stroke-width="1.3" opacity="0.94" />
+<path d="M 166.7 201.9 Q 193.5 206.7 221.0 205.4 A 9.5 9.5 0 0 1 223.0 186.6 Q 196.5 179.3 169.3 178.1 A 12.0 12.0 0 0 1 166.7 201.9 Z" fill="#E03C31" stroke="#A8241B" stroke-width="1.6" />
+<path d="M 213.1 197.3 Q 215.8 225.5 223.6 252.9 A 6.5 6.5 0 0 1 236.4 251.1 Q 236.2 222.5 230.9 194.7 A 9.0 9.0 0 0 1 213.1 197.3 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<ellipse cx="238" cy="253" rx="12" ry="5" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.4" />
+<path d="M 93.3 250.5 Q 120.2 254.4 147.4 255.0 A 5.0 5.0 0 0 1 148.6 245.0 Q 121.8 239.6 94.7 237.5 A 6.5 6.5 0 0 1 93.3 250.5 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 168.0 238.0 L 168.0 206.0" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" /><path d="M 168.0 206.0 L 172.1 213.5 L 163.9 213.5 Z" fill="#38BDF8" />
+</svg>

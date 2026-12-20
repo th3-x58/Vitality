@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#F8FAFD" />
+<stop offset="100%" stop-color="#ECF2FA" />
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="320" height="320" rx="28" fill="url(#bgGrad)" />
+<ellipse cx="160" cy="272" rx="112" ry="12" fill="#DCE6F2" opacity="0.75" />
+<line x1="36" y1="268" x2="284" y2="268" stroke="#C5D3E2" stroke-width="2" stroke-linecap="round" />
+<rect x="44" y="256" width="232" height="12" rx="6" fill="#D9E3EE" stroke="#9CB0C4" stroke-width="1.5" />
+<circle cx="228.0" cy="166.0" r="14.0" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.8" />
+<path d="M 102 184 Q 158 142 212 172" fill="none" stroke="#E03C31" stroke-width="24" stroke-linecap="round" />
+<path d="M 102 184 Q 158 142 212 172" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="5 4" />
+<path d="M 199.0 176.4 Q 200.0 214.4 205.0 252.3 A 5.0 5.0 0 0 1 215.0 251.7 Q 216.0 213.6 213.0 175.6 A 7.0 7.0 0 0 1 199.0 176.4 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 95.1 184.8 Q 91.4 203.7 93.5 223.1 A 8.5 8.5 0 0 1 110.5 224.9 Q 116.6 206.3 116.9 187.2 A 11.0 11.0 0 0 1 95.1 184.8 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 97.6 217.3 Q 77.0 229.3 59.0 245.4 A 5.5 5.5 0 0 1 65.0 254.6 Q 87.0 244.7 106.4 230.7 A 8.0 8.0 0 0 1 97.6 217.3 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 158.0 150.0 L 158.0 126.0" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" /><path d="M 158.0 126.0 L 162.1 133.5 L 153.9 133.5 Z" fill="#38BDF8" />
+<path d="M 158.0 198.0 L 158.0 222.0" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" /><path d="M 158.0 222.0 L 153.9 214.5 L 162.1 214.5 Z" fill="#38BDF8" />
+</svg>

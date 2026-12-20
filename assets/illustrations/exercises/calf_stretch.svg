@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#F8FAFD" />
+<stop offset="100%" stop-color="#ECF2FA" />
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="320" height="320" rx="28" fill="url(#bgGrad)" />
+<ellipse cx="160" cy="272" rx="112" ry="12" fill="#DCE6F2" opacity="0.75" />
+<line x1="36" y1="268" x2="284" y2="268" stroke="#C5D3E2" stroke-width="2" stroke-linecap="round" />
+<rect x="236" y="54" width="20" height="214" rx="4" fill="#D9E3EE" stroke="#9CB0C4" stroke-width="1.6" />
+<circle cx="164.0" cy="86.0" r="14.0" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.8" />
+<path d="M 157.5 179.6 Q 169.7 146.4 176.5 111.8 A 15.0 15.0 0 0 1 147.5 104.2 Q 136.3 137.6 130.5 172.4 A 14.0 14.0 0 0 1 157.5 179.6 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 139.7 187.6 Q 158.8 202.1 181.1 211.5 A 9.0 9.0 0 0 1 190.9 196.5 Q 173.2 179.9 152.3 168.4 A 11.5 11.5 0 0 1 139.7 187.6 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 177.5 204.3 Q 177.2 232.3 182.0 260.2 A 6.0 6.0 0 0 1 194.0 259.8 Q 196.8 231.7 194.5 203.7 A 8.5 8.5 0 0 1 177.5 204.3 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 131.6 170.9 Q 113.4 189.8 99.5 212.5 A 8.5 8.5 0 0 1 112.5 223.5 Q 132.6 206.2 148.4 185.1 A 11.0 11.0 0 0 1 131.6 170.9 Z" fill="#38BDF8" stroke="#38BDF8" stroke-width="1.6" />
+<path d="M 98.3 212.5 Q 82.1 232.6 70.7 256.2 A 6.5 6.5 0 0 1 81.3 263.8 Q 99.9 245.4 113.7 223.5 A 9.5 9.5 0 0 1 98.3 212.5 Z" fill="#E03C31" stroke="#A8241B" stroke-width="1.6" />
+<ellipse cx="90.0" cy="240.0" rx="14.0" ry="7.0" transform="rotate(-52.0 90.0 240.0)" fill="#E03C31" stroke="#A8241B" stroke-width="1.3" opacity="0.94" />
+<path d="M 161.3 120.5 Q 197.2 125.4 233.4 127.0 A 5.0 5.0 0 0 1 234.6 117.0 Q 198.8 110.6 162.7 107.5 A 6.5 6.5 0 0 1 161.3 120.5 Z" fill="#C8D0D8" stroke="#8C9BA8" stroke-width="1.6" />
+<path d="M 124.0 236.0 L 92.0 254.0" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" /><path d="M 92.0 254.0 L 96.5 246.7 L 100.6 253.9 Z" fill="#38BDF8" />
+</svg>
